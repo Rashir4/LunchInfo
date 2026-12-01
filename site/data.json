@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "week": 49,
- "generated_at": "2026-11-30T16:25:19+00:00",
+ "generated_at": "2026-12-01T23:21:16+00:00",
  "anchor": "Lennart Torstenssonsgatan, Göteborg",
  "restaurants": [
   {
@@ -351,7 +351,7 @@
    "days": {
     "tue": [
      {
-      "text": "Dagens Fångst 165 kr – Dagens fångst serveras med chilirostad savoykål, syrlig hollandaisesås & smörslungad potatis.",
+      "text": "Dagens Fångst 165 kr – Dagens fångst serveras med kokt potatis, ugnsrostade betor, skaldjurssås, färska örter & picklad rödlök.",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -367,11 +367,10 @@
     ],
     "wed": [
      {
-      "text": "Dagens fångst 165 kr – Fisk- & skaldjursgryta med saffran, rostad rotselleri, fänkålscrudité & dillslungad potatis.",
+      "text": "Dagens fångst 165 kr – Dagens fångst serveras med ugnsrostad potatis, brysselkål, brynt smör & picklad polkabeta.",
       "tag": "fisk",
       "types": [
-       "fisk",
-       "gryta"
+       "fisk"
       ]
      },
      {
@@ -384,7 +383,7 @@
     ],
     "thu": [
      {
-      "text": "Dagens fångst 165 kr – Pankobakad fångst serveras med smörslungad haricoverts, kall örtsås & rostad potatis.",
+      "text": "Dagens fångst 165 kr – Fiskgratäng med hummersås och duchesse, toppas med färska räkor & örter.",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -400,7 +399,7 @@
     ],
     "fri": [
      {
-      "text": "Dagens fångst 165 kr – Citronbakad fångst serveras med brynt smör, pepparrot & potatis- & palsternackstomp.",
+      "text": "Dagens fångst 165 kr – Dagens fångst serveras med dillslungad potatis, musselvelouté, dillolja & lättsyrade rödlöksringar. .",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -705,7 +704,7 @@
    "days": {
     "tue": [
      {
-      "text": "UGNSBAKAD KYCKLINGBRÖSTFILÉ – trattkantarellgräddsås, klyftpotatis",
+      "text": "UGNSBAKAD KYCKLINGBRÖSTFILÉ 149 KR – trattkantarellgräddsås, klyftpotatis",
       "types": [
        "kyckling"
       ]
@@ -717,7 +716,7 @@
       ]
      },
      {
-      "text": "PESTOBAKAD SEJFILÉ – purjolök och tomatragu, limesmörsås, kokt potatis",
+      "text": "PESTOBAKAD SEJFILÉ 165 KR – purjolök och tomatragu, limesmörsås, kokt potatis",
       "tag": "fisk",
       "types": [
        "fisk",
@@ -725,7 +724,7 @@
       ]
      },
      {
-      "text": "BAKAD BLOMKÅL – pommes Anna, rostade kikärtor, örtmajonnäs",
+      "text": "BAKAD BLOMKÅL 149 KR – pommes Anna, rostade kikärtor, örtmajonnäs",
       "tag": "veg",
       "types": [
        "veg"
@@ -737,7 +736,7 @@
     ],
     "wed": [
      {
-      "text": "UGNSBAKAD KYCKLINGBRÖSTFILÉ – trattkantarellgräddsås, klyftpotatis",
+      "text": "UGNSBAKAD KYCKLINGBRÖSTFILÉ 149 KR – trattkantarellgräddsås, klyftpotatis",
       "types": [
        "kyckling"
       ]
@@ -749,7 +748,7 @@
       ]
      },
      {
-      "text": "PESTOBAKAD SEJFILÉ – purjolök och tomatragu, limesmörsås, kokt potatis",
+      "text": "PESTOBAKAD SEJFILÉ 165 KR – purjolök och tomatragu, limesmörsås, kokt potatis",
       "tag": "fisk",
       "types": [
        "fisk",
@@ -757,7 +756,7 @@
       ]
      },
      {
-      "text": "BAKAD BLOMKÅL – pommes Anna, rostade kikärtor, örtmajonnäs",
+      "text": "BAKAD BLOMKÅL 149 KR – pommes Anna, rostade kikärtor, örtmajonnäs",
       "tag": "veg",
       "types": [
        "veg"
@@ -769,7 +768,7 @@
     ],
     "thu": [
      {
-      "text": "FLÄSKSCHNITZEL – lökfrästa ärtor, persiljesmör, rödvinssås, rostad potatis",
+      "text": "FLÄSKSCHNITZEL 149 KR – lökfrästa ärtor, persiljesmör, rödvinssås, rostad potatis",
       "types": [
        "kott"
       ]
@@ -781,7 +780,7 @@
       ]
      },
      {
-      "text": "PESTOBAKAD SEJFILÉ – purjolök och tomatragu, limesmörsås, kokt potatis",
+      "text": "PESTOBAKAD SEJFILÉ 165 KR – purjolök och tomatragu, limesmörsås, kokt potatis",
       "tag": "fisk",
       "types": [
        "fisk",
@@ -789,7 +788,7 @@
       ]
      },
      {
-      "text": "BAKAD BLOMKÅL – pommes Anna, rostade kikärtor, örtmajonnäs",
+      "text": "BAKAD BLOMKÅL 149 KR – pommes Anna, rostade kikärtor, örtmajonnäs",
       "tag": "veg",
       "types": [
        "veg"
@@ -801,7 +800,7 @@
     ],
     "fri": [
      {
-      "text": "FLÄSKSCHNITZEL – lökfrästa ärtor, persiljesmör, rödvinssås, rostad potatis",
+      "text": "FLÄSKSCHNITZEL 149 KR – lökfrästa ärtor, persiljesmör, rödvinssås, rostad potatis",
       "types": [
        "kott"
       ]
@@ -813,7 +812,7 @@
       ]
      },
      {
-      "text": "PESTOBAKAD SEJFILÉ – purjolök och tomatragu, limesmörsås, kokt potatis",
+      "text": "PESTOBAKAD SEJFILÉ 165 KR – purjolök och tomatragu, limesmörsås, kokt potatis",
       "tag": "fisk",
       "types": [
        "fisk",
@@ -821,7 +820,7 @@
       ]
      },
      {
-      "text": "BAKAD BLOMKÅL – pommes Anna, rostade kikärtor, örtmajonnäs",
+      "text": "BAKAD BLOMKÅL 149 KR – pommes Anna, rostade kikärtor, örtmajonnäs",
       "tag": "veg",
       "types": [
        "veg"
@@ -996,97 +995,117 @@
    "days": {
     "mon": [
      {
-      "text": "Rostad rotselleri – Rotsellerisås – Savoykål – Sojabönor"
+      "text": "Svamprisotto – Parmesan – Gremolata – Gemsallad",
+      "types": [
+       "pasta",
+       "sallad"
+      ]
      },
      {
-      "text": "Dagens fångst – Morotsmörsås – Blomkål – Dill",
+      "text": "Dagens fångst – Skaldjusrssås – Palsternacka – Rödlök",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Glacerad fläsksida – Hoisinsås - Spetskål – Silverlök",
+      "text": "Grillad kyckling – Vinägersky – Spetskål – Purjolök",
       "types": [
-       "kott"
+       "kyckling"
       ]
      }
     ],
     "tue": [
      {
-      "text": "Rostad rotselleri – Rotsellerisås – Savoykål – Sojabönor"
+      "text": "Svamprisotto – Parmesan – Gremolata – Gemsallad",
+      "types": [
+       "pasta",
+       "sallad"
+      ]
      },
      {
-      "text": "Dagens fångst – Morotsmörsås – Blomkål – Dill",
+      "text": "Dagens fångst – Skaldjusrssås – Palsternacka – Rödlök",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Glacerad fläsksida – Hoisinsås - Spetskål – Silverlök",
+      "text": "Grillad kyckling – Vinägersky – Spetskål – Purjolök",
       "types": [
-       "kott"
+       "kyckling"
       ]
      }
     ],
     "wed": [
      {
-      "text": "Rostad rotselleri – Rotsellerisås – Savoykål – Sojabönor"
+      "text": "Svamprisotto – Parmesan – Gremolata – Gemsallad",
+      "types": [
+       "pasta",
+       "sallad"
+      ]
      },
      {
-      "text": "Dagens fångst – Morotsmörsås – Blomkål – Dill",
+      "text": "Dagens fångst – Skaldjusrssås – Palsternacka – Rödlök",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Glacerad fläsksida – Hoisinsås - Spetskål – Silverlök",
+      "text": "Grillad kyckling – Vinägersky – Spetskål – Purjolök",
       "types": [
-       "kott"
+       "kyckling"
       ]
      }
     ],
     "thu": [
      {
-      "text": "Rostad rotselleri – Rotsellerisås – Savoykål – Sojabönor"
+      "text": "Svamprisotto – Parmesan – Gremolata – Gemsallad",
+      "types": [
+       "pasta",
+       "sallad"
+      ]
      },
      {
-      "text": "Dagens fångst – Morotsmörsås – Blomkål – Dill",
+      "text": "Dagens fångst – Skaldjusrssås – Palsternacka – Rödlök",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Glacerad fläsksida – Hoisinsås - Spetskål – Silverlök",
+      "text": "Grillad kyckling – Vinägersky – Spetskål – Purjolök",
       "types": [
-       "kott"
+       "kyckling"
       ]
      }
     ],
     "fri": [
      {
-      "text": "Rostad rotselleri – Rotsellerisås – Savoykål – Sojabönor"
+      "text": "Svamprisotto – Parmesan – Gremolata – Gemsallad",
+      "types": [
+       "pasta",
+       "sallad"
+      ]
      },
      {
-      "text": "Dagens fångst – Morotsmörsås – Blomkål – Dill",
+      "text": "Dagens fångst – Skaldjusrssås – Palsternacka – Rödlök",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Glacerad fläsksida – Hoisinsås - Spetskål – Silverlök",
+      "text": "Grillad kyckling – Vinägersky – Spetskål – Purjolök",
       "types": [
-       "kott"
+       "kyckling"
       ]
      }
     ]
    },
    "error": null,
-   "stale_week": 48
+   "stale_week": null
   },
   {
    "id": "kizuna",
@@ -3787,7 +3806,7 @@
       "text": "Meat patties"
      },
      {
-      "text": "Pocherad dagens fångst – Skaldjursås/ Bakad kål/ Dill/ Palsternackspure",
+      "text": "Pocherad dagens fångst – Skaldjursås/ Bakad kål/ Dill/ Potatis och Palsternackspure",
       "tag": "fisk",
       "types": [
        "fisk"
