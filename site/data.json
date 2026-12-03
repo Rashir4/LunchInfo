@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "week": 49,
- "generated_at": "2026-12-01T23:21:16+00:00",
+ "generated_at": "2026-12-03T04:28:56+00:00",
  "anchor": "Lennart Torstenssonsgatan, Göteborg",
  "restaurants": [
   {
@@ -1742,7 +1742,7 @@
     ],
     "wed": [
      {
-      "text": "BIff Stroganoff med sur grädde och pilaffris",
+      "text": "Biff Stroganoff med sur grädde och pilaffris",
       "types": [
        "kott"
       ]
@@ -1831,7 +1831,7 @@
     ]
    },
    "error": null,
-   "stale_week": 48
+   "stale_week": null
   },
   {
    "id": "restaurang-c",
@@ -3677,7 +3677,7 @@
     ],
     "wed": [
      {
-      "text": "Street food: Ångkokt fisk, potatispuré, gulbetor & dillkräm",
+      "text": "Street food: Ångkokt fisk, potatispuré, fänkål, gulbetor & dillkräm",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -3690,7 +3690,7 @@
       ]
      },
      {
-      "text": "Greens: Tabouleh, kikärtor, rostad aubergine, zucchini, lime- & mynta yoghurt",
+      "text": "Greens: Tabouleh, kikärtor, rostad aubergine & zucchini, lime- & mynta yoghurt",
       "tag": "veg",
       "types": [
        "veg"
