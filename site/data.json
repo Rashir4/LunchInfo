@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "week": 49,
- "generated_at": "2026-12-03T04:28:56+00:00",
+ "generated_at": "2026-12-04T05:40:02+00:00",
  "anchor": "Lennart Torstenssonsgatan, Göteborg",
  "restaurants": [
   {
@@ -3699,10 +3699,9 @@
     ],
     "thu": [
      {
-      "text": "Street food: Kyckling (fläsk) mongolisk BBQ, basmatiris, böngroddar, koriander & sesamdressing",
+      "text": "Street food: Pluma (fläsk) mongolisk BBQ, basmatiris, böngroddar, koriander & sesamdressing",
       "types": [
-       "kott",
-       "kyckling"
+       "kott"
       ]
      },
      {
