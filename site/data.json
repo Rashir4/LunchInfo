@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "week": 50,
- "generated_at": "2026-12-09T18:36:16+00:00",
+ "generated_at": "2026-12-10T20:28:02+00:00",
  "anchor": "Lennart Torstenssonsgatan, Göteborg",
  "restaurants": [
   {
@@ -1212,48 +1212,6 @@
    "cuisine": "Thailändskt",
    "static_menu": false,
    "days": {
-    "wed": [
-     {
-      "text": "Massamancurry med kyckling. (nr. 7 på meny)",
-      "types": [
-       "kyckling",
-       "gryta"
-      ]
-     },
-     {
-      "text": "Pad Baigrapao med fläskfärs. (nr. 10 på meny)",
-      "types": [
-       "kott",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "Pad See Ew med grönsaker vegetarisk. (nr. 3 a på meny)",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "Wokade blandade grönsaker, vegan.",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "Veggi vårrullar. (nr. 20 på meny)"
-     },
-     {
-      "text": "Pat See Ew med grönsaker vegetarisk. (nr. 3a på meny)",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
     "thu": [
      {
       "text": "Gröncurrygryta med kyckling. (nr. 5 på meny)",
@@ -3537,7 +3495,7 @@
     ],
     "thu": [
      {
-      "text": "Street food: Panerad spätta, dillpickald gurka, tartarsås & rostad potatis",
+      "text": "Street food: Panerad spätta, dillpickald gurka, tartarsås & potatis",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -3550,7 +3508,7 @@
       ]
      },
      {
-      "text": "Greens: Linsgryta med rökt paprika, kokosmjölk & morot",
+      "text": "Greens: Het thaiLinsgryta med , kokosmjölk & kål",
       "tag": "veg",
       "types": [
        "veg",
@@ -5043,130 +5001,8 @@
    "lunch_hours": "11.00–13.30",
    "cuisine": "Husmanskost",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "KÖTT: Krämig paprikagryta på högrev, potatismos, syrade grönsaker & rökt sidfläsk L",
-      "types": [
-       "kott",
-       "gryta"
-      ]
-     },
-     {
-      "text": "FISK: Varmrökt laxpasta med tomatsås, stekta grönsaker & riven hårdost G",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "pasta"
-      ]
-     },
-     {
-      "text": "VEG: Halloumipasta med tomatsås, stekta grönsaker & riven hårdost G",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "KÖTT: Stekt rimmat fläsk med frasiga raggmunkar & rårörda lingon, alt. löksås & persiljepotatis G L",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "FISK: Dagens fångst med spenatsås smaksatt med brynt smör, kokt ägg & färskriven pepparrot L",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "VEG: Svampstuvning med västerbottensost, raggmunk & rårörda lingon G L",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "gryta"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "KÖTT: Marockanska nötfärsbiffar med grönsakscous-cous & yoghurtsås",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "FISK: MATSMAKs gräddiga fisksoppa, toppad med räkor, dill, aioli & vitlöksbröd G L",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "soppa"
-      ]
-     },
-     {
-      "text": "VEG: Gräddig jordärtsskockssoppa med rostade rotsaker, aioli & vitlöksbröd L G",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "soppa"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "KÖTT: Fläskfilé Africana med mango chutney, jordnötter & ris",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "FISK: Panerad fisk med brynt smör-majonäs, stekta grönsaker & kokt potatis L G",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "VEG: Tofu Africana med mango chutney, jordnötter & ris",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "KÖTT: Friterad kyckling med currysås, ris, sweet chili & wokade grönsaker G",
-      "types": [
-       "kott",
-       "kyckling",
-       "gryta",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "FISK: Stekt regnbåge med rödbetssmör, pepparrotskräm, äpple, rågkrisp & potatispuré. L G",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "VEG: Friterad fetaost med currysås, ris, sweet chili & wokade grönsaker G",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "gryta",
-       "nudlar"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "FetchError: failed to fetch https://matsmak.se/dagens-lunch/ after 3 attempts: HTTPSConnectionPool(host='matsmak.se', port=443): Max retries exceeded with url: /dagens-lunch/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='matsmak.se', port=443) at 0x774ab40f0830>, 'Connection to matsmak.se timed out. (connect timeout=20)'))",
    "stale_week": null
   },
   {
