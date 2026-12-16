@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "week": 51,
- "generated_at": "2026-12-14T21:53:16+00:00",
+ "generated_at": "2026-12-16T00:51:07+00:00",
  "anchor": "Lennart Torstenssonsgatan, Göteborg",
  "restaurants": [
   {
@@ -353,10 +353,11 @@
    "days": {
     "tue": [
      {
-      "text": "Dagens Fångst 165 kr – Dagens fångst serveras med potatispuré, vitvinssås & fänkålscrudité.",
+      "text": "Dagens Fångst 165 kr – Fisk- & skaldjursgryta med citronsås & kokt potatis.",
       "tag": "fisk",
       "types": [
-       "fisk"
+       "fisk",
+       "gryta"
       ]
      },
      {
@@ -369,11 +370,10 @@
     ],
     "wed": [
      {
-      "text": "Dagens fångst 165 kr – Fiskgryta serveras med rostad potatis, bakade morötter & palsternacka.",
+      "text": "Dagens fångst 165 kr – Dagens fångst serveras med ört- & smörslungad potatis, ostronskivling, champagnesås & äppelsyrad fänkål.",
       "tag": "fisk",
       "types": [
-       "fisk",
-       "gryta"
+       "fisk"
       ]
      },
      {
@@ -386,11 +386,10 @@
     ],
     "thu": [
      {
-      "text": "Dagens fångst 165 kr – Fisk- & skaldjurssoppa med tomat och saffran toppas med räkor & aioli.",
+      "text": "Dagens fångst 165 kr – Dagens fångst serveras med potatisstomp, ärtpuré, musselvelouté & lättpicklad rödlök.",
       "tag": "fisk",
       "types": [
-       "fisk",
-       "soppa"
+       "fisk"
       ]
      },
      {
@@ -403,7 +402,7 @@
     ],
     "fri": [
      {
-      "text": "Dagens fångst 165 kr – Pestobakad fångst serveras med bakad potatis, hyvlade betor samt en kall & syrlig gräslöksås.",
+      "text": "Dagens fångst 165 kr – Dagens fångst serveras med dillslungad potatis, gröna ärtor, färskriven pepparrot & brynt smör.",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -5009,8 +5008,129 @@
    "lunch_hours": "11.00–13.30",
    "cuisine": "Husmanskost",
    "static_menu": false,
-   "days": {},
-   "error": "FetchError: failed to fetch https://matsmak.se/dagens-lunch/ after 3 attempts: HTTPSConnectionPool(host='matsmak.se', port=443): Max retries exceeded with url: /dagens-lunch/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='matsmak.se', port=443) at 0x710ce4069e20>, 'Connection to matsmak.se timed out. (connect timeout=20)'))",
+   "days": {
+    "mon": [
+     {
+      "text": "KÖTT: Lasagne al forno med krämig ostsås, tomat- och rödlökssallad, ruccola & riven hårdost (G, L)",
+      "types": [
+       "kott",
+       "pasta",
+       "sallad"
+      ]
+     },
+     {
+      "text": "FISK: Dagens fångst, kokt potatis, senapsmajo smaksatt med dill & stekta grönsaker",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "VEG: Vegetariska köttbullar med pasta, tomatsås & stekta grönsaker (G)",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "pasta"
+      ]
+     }
+    ],
+    "tue": [
+     {
+      "text": "KÖTT: Stekt rimmat fläsk med frasiga raggmunkar & rårörda lingon, alt. löksås & persiljepotatis (L, G)",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "FISK: Stekt strömming med potatismos, skirat smör, ärtor & rårörda lingon (L, G)",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "VEG: Svampstuvning med västerbottensost, raggmunk & rårörda lingon (L, G)",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "gryta"
+      ]
+     }
+    ],
+    "wed": [
+     {
+      "text": "KÖTT: Kycklinggryta med currysås, wokade grönsaker & ris",
+      "types": [
+       "kott",
+       "kyckling",
+       "gryta",
+       "nudlar"
+      ]
+     },
+     {
+      "text": "FISK: MATSMAKs gräddiga fisksoppa, toppad med räkor, dill, aioli & vitlöksbröd (L, G)",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "soppa"
+      ]
+     },
+     {
+      "text": "VEG: Gräddig jordärtsskockssoppa med rostade rotsaker, aioli & vitlöksbröd (L, G)",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "soppa"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "KÖTT: Helstekt fläskkarré med rostad potatis, brysselkål & gräddig senapssås (L)",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "FISK: Panerad fisk med tartarsås, mushy peas & kokt potatis (G)",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": ")VEG: Kikärtsbiffar med rostad potatis, brysselkål & gräddig senapssås (L)",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "KÖTT: Friterad kyckling med pommes frites, guacamole & tomatsalsa (G)",
+      "types": [
+       "kott",
+       "kyckling"
+      ]
+     },
+     {
+      "text": "FISK: Sotad tonfisk med tortillas, tomatsalsa, guacamole & picklad lök",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "VEG: Friterad fetaost med pommes frites, guacamole & tomatsalsa (G)",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
