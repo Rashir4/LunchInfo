@@ -1,7 +1,7 @@
 {
  "year": 2026,
- "week": 51,
- "generated_at": "2026-12-18T10:55:36+00:00",
+ "week": 52,
+ "generated_at": "2026-12-21T12:29:39+00:00",
  "anchor": "Lennart Torstenssonsgatan, Göteborg",
  "restaurants": [
   {
@@ -240,99 +240,92 @@
    "days": {
     "mon": [
      {
-      "text": "Fläskschnitzel med rödvinssås, Café de Paris-smör, kapris- & ansjoviskrossad potatis, ärtor, citron & persilja",
+      "text": "Fläskschnitzel med rödvinssås, Café de Paris-smör, kapris & anjoviskrossad potatis, ärtor, citron & persilja",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Havets Wallenbergare med krämig potatispuré, gröna ärtor, beurre blanc, citron & dill",
+      "text": "Panerad rödspätta med rökig lök- och äppleremouladsås, syrad rödlök, krossad potatis och citron",
       "tag": "fisk",
       "types": [
-       "fisk",
-       "kott"
+       "fisk"
       ]
      },
      {
-      "text": "Bakade betor med krämig getostkräm, ugnsbakade tomater, brynt smör, rostade hasselnötter & krispig svartkål"
+      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ],
     "tue": [
      {
-      "text": "Pannbiff med rökig lök- och äppleremouladsås, krossad potatis, rostad broccoli och sky",
+      "text": "Wallenbergare med potatispuré, lingon, gröna ärtor och skirat smör",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Havets Wallenbergare med krämig potatispuré, gröna ärtor, beurre blanc, citron & dill",
+      "text": "Panerad rödspätta med rökig lök och äpple remouladsås, syrad rödlök, krossade potatis med örter och citron",
       "tag": "fisk",
       "types": [
-       "fisk",
-       "kott"
+       "fisk"
       ]
      },
      {
-      "text": "Bakade betor med krämig getostkräm, ugnsbakade tomater, brynt smör, rostade hasselnötter & krispig svartkål"
+      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ],
     "wed": [
      {
-      "text": "Friterad kyckling med kimchigurka, salladslök, sesam, ris och rostad chilimajonnäs",
+      "text": "Citronstekt kycklinglår med dijonsås, timjan, krossad potatis och örtslungade haricot vertes",
       "types": [
-       "kyckling",
-       "sallad"
+       "kyckling"
       ]
      },
      {
-      "text": "Havets Wallenbergare med krämig potatispuré, gröna ärtor, beurre blanc, citron & dill",
+      "text": "Panerad rödspätta med rökig lök och äpple remouladsås, syrad rödlök, krossade potatis med örter och citron",
       "tag": "fisk",
       "types": [
-       "fisk",
-       "kott"
+       "fisk"
       ]
      },
      {
-      "text": "Bakade betor med krämig getostkräm, ugnsbakade tomater, brynt smör, rostade hasselnötter & krispig svartkål"
+      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ],
     "thu": [
      {
-      "text": "Krispig parmesankyckling med krämig pestopasta och citronricotta, ruccola och citronette",
+      "text": "Nötfärsbiff med grönpepparsås, pommes frites och glaserade morötter",
       "types": [
-       "kyckling",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Havets Wallenbergare med krämig potatispuré, gröna ärtor, beurre blanc, citron & dill",
-      "tag": "fisk",
-      "types": [
-       "fisk",
        "kott"
       ]
      },
      {
-      "text": "Bakade betor med krämig getostkräm, ugnsbakade tomater, brynt smör, rostade hasselnötter & krispig svartkål"
+      "text": "Panerad rödspätta med rökig lök och äpple remouladsås, syrad rödlök, krossade potatis med örter och citron",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ],
     "fri": [
      {
-      "text": "Bräserad griskind med potatispuré, rödvinssås, rostad jordärtskocka och ruccolasallad",
+      "text": "Kalvhögrev med rostad potatis, dragonkål, persilja och skysås",
       "types": [
-       "sallad"
-      ]
-     },
-     {
-      "text": "Havets Wallenbergare med krämig potatispuré, gröna ärtor, beurre blanc, citron & dill",
-      "tag": "fisk",
-      "types": [
-       "fisk",
        "kott"
       ]
      },
      {
-      "text": "Bakade betor med krämig getostkräm, ugnsbakade tomater, brynt smör, rostade hasselnötter & krispig svartkål"
+      "text": "Panerad rödspätta med rökig lök och äpple remouladsås, syrad rödlök, krossade potatis med örter och citron",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ]
    },
@@ -350,8 +343,74 @@
    "lunch_hours": "tis–fre 11.30–14.00",
    "cuisine": "Fisk & skaldjur",
    "static_menu": true,
-   "days": {},
-   "error": "ValidationError: parser returned no dishes for any weekday",
+   "days": {
+    "tue": [
+     {
+      "text": "Dagens Fångst 165 kr – Fisk- & skaldjursgryta med citronsås & kokt potatis.",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Räksmörgås 255 kr – Klassisk räksmörgås med 150g handskalade räkor.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     }
+    ],
+    "wed": [
+     {
+      "text": "Dagens fångst 165 kr – Dagens fångst serveras med ört- & smörslungad potatis, ostronskivling, champagnesås & äppelsyrad fänkål.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Räksmörgås 255 kr – Klassisk räksmörgås med 150g handskalade räkor",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "Dagens fångst 165 kr – Dagens fångst serveras med potatisstomp, ärtpuré, musselvelouté & lättpicklad rödlök.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Räksmörgås 255 kr – Klassisk räksmörgås med 150g handskalade räkor.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "Dagens fångst 165 kr – Dagens fångst serveras med dillslungad potatis, gröna ärtor, färskriven pepparrot & brynt smör.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Räksmörgås 255 kr – Klassisk räksmörgås med 150g handskalade räkor.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
@@ -376,101 +435,37 @@
       ]
      },
      {
-      "text": "Dagens fångst Grenoble med rödbeta kapris, brynt smör, citron serveras med potatispuré",
+      "text": "Dagens fångst serveras med musselveloute broccoli, senapsfrö & kokt potatis",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Chicken Teriyaki med chilimajonnäs asiatisk kålsallad & jasminris",
+      "text": "Färsbiff serveras med pepparsås haricot verts, rostad potatis",
       "types": [
-       "kyckling",
-       "sallad"
+       "kott"
       ]
      }
     ],
     "tue": [
      {
-      "text": "Samosas ananas salsa, yoghurt, kålsallad & ris",
+      "text": "Pasta Puttanesca med rostad paprika oliver, kapris & grana padano",
       "types": [
-       "sallad"
-      ]
-     },
-     {
-      "text": "Panerad fiskfilé serveras med tartarsås ärtor, kokt potatis & crudité",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Nattbakad fläskkarré med lök & senapssås broccoli & rostad potatis",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Palak paneer med grillost serveras med spenat i krämigsås med ris chutney & koriander"
-     },
-     {
-      "text": "Vitvinspocherad dagens fiskfångst serveras med räkor, hummersås, haricotvert & kokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Viltskavsgryta med svamp och rotfrukter potatispurè och rårörda lingon",
-      "types": [
-       "gryta"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Vegetarisk svamprisotto med getost rostade frön, betor & spenat",
-      "tag": "veg",
-      "types": [
-       "veg",
        "pasta"
       ]
      },
      {
-      "text": "Lax serveras med rostad tomat saffransaioli, spenat & smörbönor",
+      "text": "Lax Teriyaki serveras med sojabönor vårlök, chilimayo & Jasminris",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Pannbiff serveras med löksky saltgurka, lingon & potatismos",
+      "text": "Pasta med Salsicciafärs kapris, fänkålssallad & grana padano",
       "types": [
-       "kott"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Salladsost pumpa, pumpafrön, krasse, dragon dressing & rostad potatis",
-      "types": [
-       "sallad"
-      ]
-     },
-     {
-      "text": "Stekt fiskfilé med blomkålspuré torkad chorizo brynt smör & örtslungad potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "kott"
-      ]
-     },
-     {
-      "text": "Korean Chicken gochujang, vårlök, sesam, sojamayo, gurksallad & jasminris",
-      "types": [
-       "kyckling",
+       "pasta",
        "sallad"
       ]
      }
@@ -490,8 +485,122 @@
    "lunch_hours": "Mån–fre 11.30–14.00",
    "cuisine": "Modern svenskt",
    "static_menu": false,
-   "days": {},
-   "error": "ValidationError: parser returned no dishes for any weekday",
+   "days": {
+    "mon": [
+     {
+      "text": "Citronbakad lax med kokt potatis, vitvinskokt fänkål och Sandefjordssås.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Stekt kycklingbröst med potatispuré samt en ragu på morot, puylinser och spenat. Serveras med en rostad kycklingbuljong smaksatt med dragon.",
+      "types": [
+       "kyckling",
+       "gryta",
+       "soppa"
+      ]
+     },
+     {
+      "text": "Vegetarisk kålpudding med kokt potatis samt rårörda lingon.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "tue": [
+     {
+      "text": "Dagens fångst med dillslungad potatis, hyvlad rädisa, haricots verts & skummad vitvinssås.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Stekt fläsk med raggmunk & rårörda lingon eller kokt potatis och löksås.",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Vegetarisk kålpudding med kokt potatis samt rårörda lingon.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "wed": [
+     {
+      "text": "Fisk- och skaldjurssoppa med blåmusslor, grillat vitlöksbröd & örtaioli.",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "soppa"
+      ]
+     },
+     {
+      "text": "Gräddstuvad pytt i panna med stekt ägg samt inlagda rödbetor.",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Vegetarisk kålpudding med kokt potatis samt rårörda lingon.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "Smörbakad kolja med kokt potatis, picklade senapsfrön, kryddbakad morot & dillsås.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Kalops serveras med inlagda rödbetor samt kokt potatis.",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Gnocci med pumpa, svamp & salvia.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "Fish and chips serveras med tartarsås samt krossade gröna ärtor.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Sous vide-bakad karré med citron & timjan, rostade rotfrukter serveras med stuvade champinjoner.",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Gnocci med pumpa, svamp & salvia.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
@@ -659,7 +768,7 @@
    "cuisine": "Modern svenskt",
    "static_menu": false,
    "days": {},
-   "error": "ValidationError: parser returned no dishes for any weekday",
+   "error": "FetchError: no lunch PDF link found on the Corner lunch page",
    "stale_week": null
   },
   {
@@ -676,115 +785,95 @@
    "days": {
     "mon": [
      {
-      "text": "Stekt lax med sandefjordssås, potatispuré & rostad broccoli",
+      "text": "Stekt regnbågsforell med romsås, dillpotatis & rostad broccoli",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Schnitzel med kryddsmör, rostad potatis, citron och kålsallad",
+      "text": "Schnitzel med kapris- och ansjovissmör, rostad potatis, citron och kålsallad",
       "types": [
        "kott",
        "sallad"
       ]
      },
      {
-      "text": "Helstekt blomkål med brynt hasselnötssmör, friterad svartkål & potatispuré",
+      "text": "Svamp tortellini med krämig pesto, semitorkade tomater, ruccola & grana padano",
       "tag": "veg",
       "types": [
-       "veg"
+       "veg",
+       "pasta"
       ]
      }
     ],
     "tue": [
      {
-      "text": "Ägg- och parmesanpanerad långa med rostad potatis, kapriscremé & sockerärtor",
+      "text": "Friterad spätta med dansk remoulade, ärtor & kokt potatis",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Lasagne med tomat- och löksallad samt rostad vitlökscremé",
-      "types": [
-       "pasta",
-       "sallad"
-      ]
+      "text": "Boef borguignion med potatispuré"
      },
      {
-      "text": "Helstekt blomkål med brynt hasselnötssmör, friterad svartkål & potatispuré",
+      "text": "Svamp tortellini med krämig pesto, semitorkade tomater, ruccola & grana padano",
       "tag": "veg",
       "types": [
-       "veg"
+       "veg",
+       "pasta"
       ]
      }
     ],
     "wed": [
      {
-      "text": "Fisk- och skaldjurssoppa med crudité, räkor & vitlöksbröd",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "soppa"
-      ]
-     },
-     {
-      "text": "Pytt i panna med stekt ägg & betor",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Helstekt blomkål med brynt hasselnötssmör, friterad svartkål & potatispuré",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Pocherad kolja med äggsås, ärtor, bacon & kokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "kott"
-      ]
-     },
-     {
-      "text": "Köttbullar & prinskorv serveras med Janssons frestelse & rödkål",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Helstekt blomkål med brynt hasselnötssmör, friterad svartkål & potatispuré",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Pocherad kolja med potatispuré, skaldjurssås, rostad spetskål & dill",
+      "text": "Pocherad kolja med betor, kapris, pepparrot & brynt smör",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Helstekt ryggbiff med potatisgratäng, pepparsås & baconfrästa haricot verts",
+      "text": "Helstekt ryggbiff med lök, senapscremé, skysås & stekt potatis",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Helstekt blomkål med brynt hasselnötssmör, friterad svartkål & potatispuré",
+      "text": "Svamp tortellini med krämig pesto, semitorkade tomater, ruccola & grana padano",
       "tag": "veg",
       "types": [
-       "veg"
+       "veg",
+       "pasta"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "GOD JUL",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Svamp tortellini med krämig pesto, semitorkade tomater, ruccola & grana padano",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "pasta"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "Svamp tortellini med krämig pesto, semitorkade tomater, ruccola & grana padano",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "pasta"
       ]
      }
     ]
@@ -803,99 +892,8 @@
    "lunch_hours": "mån–fre 11.30–14.00",
    "cuisine": "Modern svenskt",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "Rostad pumpa – Smörsås – Brysselkål – Mandel"
-     },
-     {
-      "text": "Dagens fångst – Sandefjordsås – Morot – Purjolök",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Confiterat anklår – Vinägersky – Bacon – Brysselkål",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Rostad pumpa – Smörsås – Brysselkål – Mandel"
-     },
-     {
-      "text": "Dagens fångst – Sandefjordsås – Morot – Purjolök",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Confiterat anklår – Vinägersky – Bacon – Brysselkål",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Rostad pumpa – Smörsås – Brysselkål – Mandel"
-     },
-     {
-      "text": "Dagens fångst – Sandefjordsås – Morot – Purjolök",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Confiterat anklår – Vinägersky – Bacon – Brysselkål",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Rostad pumpa – Smörsås – Brysselkål – Mandel"
-     },
-     {
-      "text": "Dagens fångst – Sandefjordsås – Morot – Purjolök",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Confiterat anklår – Vinägersky – Bacon – Brysselkål",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Rostad pumpa – Smörsås – Brysselkål – Mandel"
-     },
-     {
-      "text": "Dagens fångst – Sandefjordsås – Morot – Purjolök",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Confiterat anklår – Vinägersky – Bacon – Brysselkål",
-      "types": [
-       "kott"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "ValidationError: parser returned no dishes for any weekday",
    "stale_week": null
   },
   {
@@ -1117,6 +1115,14 @@
       ]
      },
      {
+      "text": "Pad See Ew med grönsaker vegetarisk. (nr. 3 a på meny)",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "nudlar"
+      ]
+     },
+     {
       "text": "Wokade blandade grönsaker, vegan.",
       "tag": "veg",
       "types": [
@@ -1233,216 +1239,8 @@
    "lunch_hours": "11.00–14.45",
    "cuisine": "Husmanskost",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "Baconlindad köttfärslimpa – med Calvadossås, saltgurka, svartvinbärsgelé, rostade rotfrukter samt potatismos",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Vitvinspocherad fisk – med ägg- och persiljesås, räkor, morötter, ärtor och dillkokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Tullens kalvköttbullar – med gräddsås, rårörda lingon, pressgurka och potatismos",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Panerad ost (vegetarisk) – med rostade rotfrukter och tartarsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Vegansk kålpudding – med gräddsås, rårörda lingon, pressgurka och kokt potatis",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Schnitzel – med rödvinssås, kapris- och vitlökssmör, ärtor, sotad lök och friterad potatis",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Stekt rimmat fläsk – med löksås, rårörda lingon samt kokt potatis",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Dillbakad koljafilé – med skummad saffranssås, citronnettdressad sallad och persiljeslungad potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Tullens kalvköttbullar – med gräddsås, rårörda lingon, pressgurka och potatismos",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Panerad ost (vegetarisk) – med rostade rotfrukter och tartarsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Vegansk kålpudding – med gräddsås, rårörda lingon, pressgurka och kokt potatis",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Schnitzel – med rödvinssås, kapris- och vitlökssmör, ärtor, sotad lök och friterad potatis",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Kokt rimmad oxbringa – med pepparrotsås, skånsk senap, rotmos samt friterad palsternacka",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Bakad fiskfilé – med rödvinssky, rökt sidfläsk, purjolök, champinjoner och syltlök serveras med potatismos",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "kott"
-      ]
-     },
-     {
-      "text": "Tullens kalvköttbullar – med gräddsås, rårörda lingon, pressgurka och potatismos",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Panerad ost (vegetarisk) – med rostade rotfrukter och tartarsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Vegansk kålpudding – med gräddsås, rårörda lingon, pressgurka och kokt potatis",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Schnitzel – med rödvinssås, kapris- och vitlökssmör, ärtor, sotad lök och friterad potatis",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Grillad kafferubbad pluma – med äpple- och plommonsås, rostade grönsaker, äpple och baconblandad friterad potatis",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Smörbakad fiskfilé – med hummersås, hackade räkor, smörrostad blomkål, ärtor och potatismos",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Tullens kalvköttbullar – med gräddsås, rårörda lingon, pressgurka och potatismos",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Panerad ost (vegetarisk) – med rostade rotfrukter och tartarsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Vegansk kålpudding – med gräddsås, rårörda lingon, pressgurka och kokt potatis",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Schnitzel – med rödvinssås, kapris- och vitlökssmör, ärtor, sotad lök och friterad potatis",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Skomakarlåda – på griskind med rödvinssky, rökt sidfläsk, purjolök, champinjoner, saltgurka och potatismos",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Sotad fiskfilé – med brynt smör, hackade hasselnötter och tranbär, smörad broccoli och potatismos",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Tullens kalvköttbullar – med gräddsås, rårörda lingon, pressgurka och potatismos",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Panerad ost (vegetarisk) – med rostade rotfrukter och tartarsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Vegansk kålpudding – med gräddsås, rårörda lingon, pressgurka och kokt potatis",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Schnitzel – med rödvinssås, kapris- och vitlökssmör, ärtor, sotad lök och friterad potatis",
-      "types": [
-       "kott"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "TypeError: 'NoneType' object is not iterable",
    "stale_week": null
   },
   {
@@ -1501,9 +1299,135 @@
    "lunch_hours": "Tis–fre 11.00–15.00",
    "cuisine": "Husmanskost",
    "static_menu": false,
-   "days": {},
-   "error": "ValidationError: parser returned no dishes for any weekday",
-   "stale_week": null
+   "days": {
+    "tue": [
+     {
+      "text": "Gratinerad koljafilé med skaldjursdoftande vitvinssås samt potatispuré",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Risotto på grön sparris med hyvlad parmesanost",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Traktörs köttbullar med gräddsås & rårörda lingon",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Havets Wallenbergare med Skagenröra och potatismos",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "kott"
+      ]
+     }
+    ],
+    "wed": [
+     {
+      "text": "Oxfärsbiff med champinjon och portvinssås, gröna ärtor och stekt potatis",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Risotto på grön sparris med hyvlad parmesanost",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Traktörs köttbullar med gräddsås & rårörda lingon",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Havets Wallenbergare med Skagenröra och potatismos",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "kott"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "Fisksoppa med dagens fångst, curryräkor och färsk spenat samt dessertpaj med vaniljsås",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "gryta",
+       "soppa"
+      ]
+     },
+     {
+      "text": "Risotto på grön sparris med hyvlad parmesanost",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Traktörs köttbullar med gräddsås & rårörda lingon",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Havets Wallenbergare med Skagenröra och potatismos",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "kott"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "Africana på kycklingbröst med curry, mango chutney, jordnötter, clementiner och banan serveras med basmatiris",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Risotto på grön sparris med hyvlad parmesanost",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Traktörs köttbullar med gräddsås & rårörda lingon",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Havets Wallenbergare med Skagenröra och potatismos",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "kott"
+      ]
+     }
+    ]
+   },
+   "error": null,
+   "stale_week": 51
   },
   {
    "id": "restaurang-c",
@@ -1516,8 +1440,62 @@
    "lunch_hours": "11.00–14.00",
    "cuisine": "Varierat",
    "static_menu": false,
-   "days": {},
-   "error": "ValidationError: parser returned no dishes for any weekday",
+   "days": {
+    "mon": [
+     {
+      "text": "CHILI CON CARNE — Majskräm — Pico de gallo — Ångat ris"
+     },
+     {
+      "text": "Veckans: CHÈVRESALLAD — Betor — Valnötter — Svart ris — Salladsmix Öppettider kring jul & nyår Onsdag 23 dec: Endast kafé & cateringupphämtning (08.00–14.00) 24 dec–3 jan: Julstängt Från 4 jan: Öppet som vanligt igen!",
+      "types": [
+       "sallad"
+      ]
+     },
+     {
+      "text": "Veckans vegetariska: Tillbaka igen — från vecka 1, 2027",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     },
+     {
+      "text": "Veckans sallad: CHÈVRESALLAD — Betor — Valnötter — Svart ris — Salladsmix",
+      "types": [
+       "sallad"
+      ]
+     }
+    ],
+    "tue": [
+     {
+      "text": "VARMRÖKT LAX — Fransk potatissallad — Crudité — Örtsås eller",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "sallad"
+      ]
+     },
+     {
+      "text": "Veckans: CHÈVRESALLAD — Betor — Valnötter — Svart ris — Salladsmix Öppettider kring jul & nyår Onsdag 23 dec: Endast kafé & cateringupphämtning (08.00–14.00) 24 dec–3 jan: Julstängt Från 4 jan: Öppet som vanligt igen!",
+      "types": [
+       "sallad"
+      ]
+     },
+     {
+      "text": "Veckans vegetariska: Tillbaka igen — från vecka 1, 2027",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     },
+     {
+      "text": "Veckans sallad: CHÈVRESALLAD — Betor — Valnötter — Svart ris — Salladsmix",
+      "types": [
+       "sallad"
+      ]
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
@@ -1531,101 +1509,8 @@
    "lunch_hours": "Tis–fre 11.30–15.00",
    "cuisine": "Modern svenskt",
    "static_menu": false,
-   "days": {
-    "tue": [
-     {
-      "text": "Nattbakad pluma | apelsin & salviasås | rösti",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Kolja | ägg | pepparrot | brynt smör| persiljekräm | kokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Svamprisotto | pinjenötter | friterad kronärtskocka",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Biff à la Lindström | rotfrukter | persiljesmör | rostad potatis",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Kolja | ägg | pepparrot | brynt smör| persiljekräm | kokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Svamprisotto | pinjenötter | friterad kronärtskocka",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Coq au vin | champinjoner | sidfläsk | potatismos",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Kolja | ägg | pepparrot | brynt smör| persiljekräm | kokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Svamprisotto | pinjenötter | friterad kronärtskocka",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Kalvstek | calvadossky | valnötter | rotfruktsgratäng",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Kolja | ägg | pepparrot | brynt smör| persiljekräm | kokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Svamprisotto | pinjenötter | friterad kronärtskocka",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "FetchError: no lunch PDF link found on tvakanten.se/menyer/",
    "stale_week": null
   },
   {
@@ -1844,7 +1729,7 @@
     ]
    },
    "error": null,
-   "stale_week": null
+   "stale_week": 51
   },
   {
    "id": "focus-restaurang",
@@ -1875,20 +1760,17 @@
    "days": {
     "mon": [
      {
-      "text": "Stekt regnbåge – Stuvad grönkål och kokt potatis",
+      "text": "Pocherad kolja – Kronärtskocka och soltorkad tomat, vitvinssås och kokt potatis",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Fläskschnitzel – Skysås, gröna ärtor och stekt potatis",
-      "types": [
-       "kott"
-      ]
+      "text": "Grillad flankstek – Skysås, rostade rotfrukter och råstekt potatis"
      },
      {
-      "text": "Rostad blomkål – Brynt smör, stekta grönsaker, hasselnötter och rostad crashpotatis",
+      "text": "Raggmunk med svamp och primörer – Svamp och primörer",
       "tag": "veg",
       "types": [
        "veg"
@@ -1897,7 +1779,7 @@
     ],
     "tue": [
      {
-      "text": "Friterad spättafilé – Räkröra, grönsaker och kokt potatis",
+      "text": "Ugnsbakad torsk – Rödvinssås, blomkål och kokt potatis",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -1910,7 +1792,7 @@
       ]
      },
      {
-      "text": "Rostad blomkål – Brynt smör, stekta grönsaker, hasselnötter och rostad crashpotatis",
+      "text": "Raggmunk med svamp och primörer – Svamp och primörer",
       "tag": "veg",
       "types": [
        "veg"
@@ -1919,63 +1801,21 @@
     ],
     "wed": [
      {
-      "text": "Kometens fisksoppa – Värmande soppa med fisk och skaldjur",
+      "text": "Grillad tonfisk – Avokadocreme och ljummen potatissallad",
       "tag": "fisk",
       "types": [
        "fisk",
-       "soppa"
+       "sallad"
       ]
      },
      {
-      "text": "Boeuf Borgigogne – Serveras med potatis pure"
-     },
-     {
-      "text": "Rostad blomkål – Brynt smör, stekta grönsaker, hasselnötter och rostad crashpotatis",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Pocherad kolja – Skirat smör, rödbetor, kapris, riven pepparrot och kokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Ärtsoppa – Tre sorters kött, pankaka, sylt och vispad grädde",
-      "types": [
-       "kott",
-       "soppa"
-      ]
-     },
-     {
-      "text": "Rostad blomkål – Brynt smör, stekta grönsaker, hasselnötter och rostad crashpotatis",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Pocherad rödtungafilé – Kräft, laxfärs, vitvinssås, sockerärtor och potatis pure",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Grillad biff – Pepparsås, primörer och råstekt potatis",
+      "text": "Grillad ryggbiff – Bearnaise, bönor pommes frites",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Rostad blomkål – Brynt smör, stekta grönsaker, hasselnötter och rostad crashpotatis",
+      "text": "Raggmunk med svamp och primörer – Svamp och primörer",
       "tag": "veg",
       "types": [
        "veg"
@@ -1997,55 +1837,8 @@
    "lunch_hours": "11.30–14.00",
    "cuisine": "Italienskt",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "Pssst... på måndagar serverar vi pizza för 99 kr! Bakad kyckling med kålragu, pancetta, rödvinssås och rostad potatis",
-      "types": [
-       "kyckling",
-       "gryta",
-       "pasta"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Polpette på kalvfärs serverade med parmesanspaghetti, tomatsås, parmesan och färsk basilika",
-      "types": [
-       "kott",
-       "pasta"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Saffransfiskgryta med musslor och räkor samt aioli och crostini",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "gryta"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Spaghetti bolognese med parmesan och oregano",
-      "types": [
-       "pasta"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Panerad fisk med rostad potatis, picklad gurka och gräslöksmajonnäs",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "ValidationError: parser returned no dishes for any weekday",
    "stale_week": null
   },
   {
@@ -2256,28 +2049,27 @@
    "days": {
     "mon": [
      {
-      "text": "Grillad karré, rostad småpotatis, smörstekt svamp, gorgonzolasås, picklad silverlök.",
+      "text": "Köttbullar, potatispuré, gräddsås, rårörda lingon, smörstekt brysselkål.",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Veckans Paleo: Misobakad lax, Sojastekt pak-choi, wasabimajonnäs, hackade nötter, citron, vattenkrasse.",
+      "text": "Veckans Paleo: Tajinbakad lax, bellaverde, gochujangmayo, grillad lime, pistagenötter.",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Veckans Vegetariska: Pasta orecchiette, krämig pesto, småtomater, Burrata, saltrostade pumpakärnor.",
+      "text": "Veckans Vegetariska: Tortelloni fylld med västerbottenost/ kantarell, parmesansås, vattenkrasse, hackade nötter.",
       "tag": "veg",
       "types": [
-       "veg",
-       "pasta"
+       "veg"
       ]
      },
      {
-      "text": "Veckans Grill: Entrecote 200g (Uruguay), sötpotstispommes, chilibea, rödvinsås."
+      "text": "Veckans Grill: Entrecote 200g (Uruguay), pommes, bea, rödvinsås, lökringar."
      },
      {
       "text": "Månadens Burgare: 180g på egenmalt kött av högrev/bringa, briochebröd, joes dressing, röd cheddar, bacon, salad, tomat, rödlök, French fries.",
@@ -2285,33 +2077,40 @@
        "kott",
        "sallad",
        "burgare"
+      ]
+     },
+     {
+      "text": "Onsdagspizza: Tomatsås på san marzano tomater, ost, parmaskinka, ruccola, semitorkade tomater, burrata.",
+      "types": [
+       "kott",
+       "pasta"
       ]
      }
     ],
     "tue": [
      {
-      "text": "Timjansstekt kycklingfilé, stuvad majs, rostad sparrispotatis, picklad tomat, rödvinsås.",
+      "text": "Kyckling/gulcurry gryta, röd paprika, sockerärtor, jasminris, koriander, jordnötter.",
       "types": [
-       "kyckling"
+       "kyckling",
+       "gryta"
       ]
      },
      {
-      "text": "Veckans Paleo: Misobakad lax, Sojastekt pak-choi, wasabimajonnäs, hackade nötter, citron, vattenkrasse.",
+      "text": "Veckans Paleo: Tajinbakad lax, bellaverde, gochujangmayo, grillad lime, pistagenötter.",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Veckans Vegetariska: Pasta orecchiette, krämig pesto, småtomater, Burrata, saltrostade pumpakärnor.",
+      "text": "Veckans Vegetariska: Tortelloni fylld med västerbottenost/ kantarell, parmesansås, vattenkrasse, hackade nötter.",
       "tag": "veg",
       "types": [
-       "veg",
-       "pasta"
+       "veg"
       ]
      },
      {
-      "text": "Veckans Grill: Entrecote 200g (Uruguay), sötpotstispommes, chilibea, rödvinsås."
+      "text": "Veckans Grill: Entrecote 200g (Uruguay), pommes, bea, rödvinsås, lökringar."
      },
      {
       "text": "Månadens Burgare: 180g på egenmalt kött av högrev/bringa, briochebröd, joes dressing, röd cheddar, bacon, salad, tomat, rödlök, French fries.",
@@ -2319,103 +2118,39 @@
        "kott",
        "sallad",
        "burgare"
+      ]
+     },
+     {
+      "text": "Onsdagspizza: Tomatsås på san marzano tomater, ost, parmaskinka, ruccola, semitorkade tomater, burrata.",
+      "types": [
+       "kott",
+       "pasta"
       ]
      }
     ],
     "wed": [
      {
-      "text": "Vilskavsgryta med skogschampinjoner, potstispuré med lagrad ost, rårörda lingon, friterad persilja.",
-      "types": [
-       "gryta"
-      ]
-     },
-     {
-      "text": "Veckans Paleo: Misobakad lax, Sojastekt pak-choi, wasabimajonnäs, hackade nötter, citron, vattenkrasse.",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Veckans Vegetariska: Pasta orecchiette, krämig pesto, småtomater, Burrata, saltrostade pumpakärnor.",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Veckans Grill: Entrecote 200g (Uruguay), sötpotstispommes, chilibea, rödvinsås."
-     },
-     {
-      "text": "Månadens Burgare: 180g på egenmalt kött av högrev/bringa, briochebröd, joes dressing, röd cheddar, bacon, salad, tomat, rödlök, French fries.",
-      "types": [
-       "kott",
-       "sallad",
-       "burgare"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Lättgrillad tonfisk, jasminris, böngroddsallad, koriander, gochujangmayo, grillad lime.",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Veckans Paleo: Misobakad lax, Sojastekt pak-choi, wasabimajonnäs, hackade nötter, citron, vattenkrasse.",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Veckans Vegetariska: Pasta orecchiette, krämig pesto, småtomater, Burrata, saltrostade pumpakärnor.",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Veckans Grill: Entrecote 200g (Uruguay), sötpotstispommes, chilibea, rödvinsås."
-     },
-     {
-      "text": "Månadens Burgare: 180g på egenmalt kött av högrev/bringa, briochebröd, joes dressing, röd cheddar, bacon, salad, tomat, rödlök, French fries.",
-      "types": [
-       "kott",
-       "sallad",
-       "burgare"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Wagyu färsbiff, potatis/purjolöksgratäng, rosepepparsås, haricotvert, körvel.",
+      "text": "Kalvschnitzel panerad i panko/parmesan/citron, rostad potatis, n’duja smör, persilja.",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Veckans Paleo: Misobakad lax, Sojastekt pak-choi, wasabimajonnäs, hackade nötter, citron, vattenkrasse.",
+      "text": "Veckans Paleo: Tajinbakad lax, bellaverde, gochujangmayo, grillad lime, pistagenötter.",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Veckans Vegetariska: Pasta orecchiette, krämig pesto, småtomater, Burrata, saltrostade pumpakärnor.",
+      "text": "Veckans Vegetariska: Tortelloni fylld med västerbottenost/ kantarell, parmesansås, vattenkrasse, hackade nötter.",
       "tag": "veg",
       "types": [
-       "veg",
-       "pasta"
+       "veg"
       ]
      },
      {
-      "text": "Veckans Grill: Entrecote 200g (Uruguay), sötpotstispommes, chilibea, rödvinsås."
+      "text": "Veckans Grill: Entrecote 200g (Uruguay), pommes, bea, rödvinsås, lökringar."
      },
      {
       "text": "Månadens Burgare: 180g på egenmalt kött av högrev/bringa, briochebröd, joes dressing, röd cheddar, bacon, salad, tomat, rödlök, French fries.",
@@ -2426,9 +2161,83 @@
       ]
      },
      {
-      "text": "Fredagspizza: Tomatsås på san marzano tomater, kyckling, chèvre, oliver, semitorkade tomater, ruccola, pesto.",
+      "text": "Onsdagspizza: Tomatsås på san marzano tomater, ost, parmaskinka, ruccola, semitorkade tomater, burrata.",
       "types": [
-       "kyckling",
+       "kott",
+       "pasta"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "Julafton stängt, GOD JUL"
+     },
+     {
+      "text": "Veckans Paleo: Tajinbakad lax, bellaverde, gochujangmayo, grillad lime, pistagenötter.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Veckans Vegetariska: Tortelloni fylld med västerbottenost/ kantarell, parmesansås, vattenkrasse, hackade nötter.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     },
+     {
+      "text": "Veckans Grill: Entrecote 200g (Uruguay), pommes, bea, rödvinsås, lökringar."
+     },
+     {
+      "text": "Månadens Burgare: 180g på egenmalt kött av högrev/bringa, briochebröd, joes dressing, röd cheddar, bacon, salad, tomat, rödlök, French fries.",
+      "types": [
+       "kott",
+       "sallad",
+       "burgare"
+      ]
+     },
+     {
+      "text": "Onsdagspizza: Tomatsås på san marzano tomater, ost, parmaskinka, ruccola, semitorkade tomater, burrata.",
+      "types": [
+       "kott",
+       "pasta"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "Öppet 14-20 a la carte köket, baren till sent."
+     },
+     {
+      "text": "Veckans Paleo: Tajinbakad lax, bellaverde, gochujangmayo, grillad lime, pistagenötter.",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Veckans Vegetariska: Tortelloni fylld med västerbottenost/ kantarell, parmesansås, vattenkrasse, hackade nötter.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     },
+     {
+      "text": "Veckans Grill: Entrecote 200g (Uruguay), pommes, bea, rödvinsås, lökringar."
+     },
+     {
+      "text": "Månadens Burgare: 180g på egenmalt kött av högrev/bringa, briochebröd, joes dressing, röd cheddar, bacon, salad, tomat, rödlök, French fries.",
+      "types": [
+       "kott",
+       "sallad",
+       "burgare"
+      ]
+     },
+     {
+      "text": "Onsdagspizza: Tomatsås på san marzano tomater, ost, parmaskinka, ruccola, semitorkade tomater, burrata.",
+      "types": [
+       "kott",
        "pasta"
       ]
      }
@@ -2616,154 +2425,8 @@
    "lunch_hours": "11.00–14.00",
    "cuisine": "Husmanskost",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "Moussaka, aubergine, potatis, grädde, keso, sojafärs & grekisk sallad",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Schnitzel, rostad potatis, ansjovissmör, skysås, gröna ärtor & citron",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Pocherad fisk, kokt potatis, dillkräm & riven pepparrot",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Wijkanders Ceasarsallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Asiatisk wokpanna, sojafärs, chili, savoykål, bambuskott, nudlar & koriander",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "Panerad rödspätta, remouladsås, kokt potatis, citron & gröna ärtor",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Pannbiff, brynt löksky, potatispuré, lingon, saltgurka",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Wijkanders Ceasarsallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Sesambakad fisk, teriyakisås, jasminris, rostade cashewnötter & koriander",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "BBQ stekt kycklinglårfilè, rostad majs & chipotlekräm, kumminrostad potatis & koriander",
-      "types": [
-       "kyckling"
-      ]
-     },
-     {
-      "text": "Spenatfylld ravioli, brynt smör, stekta kantareller, ostronskivling & krasse",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Wijkanders Ceasarsallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Kikärt & morotsbiffar, rostad potatis, tartarsås & ruccola",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Lättrimmad fiskfilé, potatispuré, gräddstuvade champinjoner, citron-& örtsallad",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Biffstrogganoff, högrev, ris, smetana, saltgurka & kruspersilja",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Wijkanders Ceasarsallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Tacopaj, sojafärs, cheddarost, jalapeno, salladslök, picklad rödlök & koriander",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Fisktacos, tortillabröd, srirashamajonnäs, pico de gallo & koriander",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Fläskkarré med rödvin & örter, gräddkokt spetskål, tärnat bacon, rostad potatis & persilja",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Wijkanders Ceasarsallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "ValidationError: parser returned no dishes for any weekday",
    "stale_week": null
   },
   {
@@ -2780,16 +2443,15 @@
    "days": {
     "mon": [
      {
-      "text": "Medaglione di Carne – saftig medaljong av nötfärs serverad med krämig grönpepparsås, potatispuré och kokta gröna ärtor 169:-",
+      "text": "Pasta Diavolo – piripiri, paprika, gräddig köttfärssås 159:-",
       "types": [
-       "kott"
+       "kott",
+       "pasta"
       ]
      },
      {
-      "text": "Risotto del Giorno – krämig risotto med färsk zucchini, räkor och Grana Padano 155:-",
-      "tag": "fisk",
+      "text": "Pasta Sorrentina – pasta med tomatsås , mozzarella, basilica, grana padano 155:-",
       "types": [
-       "fisk",
        "pasta"
       ]
      },
@@ -2800,31 +2462,35 @@
       ]
      },
      {
-      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
+      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Välj mellan: panerad kycklinglårfilé, räkor eller Mozzarella di Bufala DOC 155:-",
       "types": [
-       "pasta",
+       "kyckling",
        "sallad"
       ]
      },
      {
-      "text": "Pizza Capricciosa – mozzarella, tomatsås, kokt skinka, svamp, ruccola och Grana Padano 159:-",
+      "text": "Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
       "types": [
-       "kott",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Pizza Ventricina – mozzarella, tomatsås, stark salami, ruccola och Grana Padano 159:-",
+      "types": [
        "pasta"
       ]
      }
     ],
     "tue": [
      {
-      "text": "Salmone alla Griglia – grillad laxfilé serverad med stekt potatis och sallad 169:-",
-      "tag": "fisk",
+      "text": "Pasta Diavolo – piripiri, paprika, gräddig köttfärssås 159:-",
       "types": [
-       "fisk",
-       "sallad"
+       "kott",
+       "pasta"
       ]
      },
      {
-      "text": "Risotto del Bosco – krämig risotto med en blandning av skogssvamp och Grana Padano 155:-",
+      "text": "Pasta Sorrentina – pasta med tomatsås , mozzarella, basilica, grana padano 155:-",
       "types": [
        "pasta"
       ]
@@ -2836,34 +2502,28 @@
       ]
      },
      {
-      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
+      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Välj mellan: panerad kycklinglårfilé, räkor eller Mozzarella di Bufala DOC 155:-",
       "types": [
-       "pasta",
+       "kyckling",
        "sallad"
       ]
      },
      {
-      "text": "Pizza Capricciosa – mozzarella, tomatsås, kokt skinka, svamp, ruccola och Grana Padano 159:-",
+      "text": "Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
       "types": [
-       "kott",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Pizza Ventricina – mozzarella, tomatsås, stark salami, ruccola och Grana Padano 159:-",
+      "types": [
        "pasta"
       ]
      }
     ],
     "wed": [
      {
-      "text": "Amatriciana – pasta med pancetta, tomatsås, pecorino romano och chili 155:-",
-      "types": [
-       "pasta"
-      ]
-     },
-     {
-      "text": "Crocco Mare – panerad fisk serverad med stekt potatis, sallad och tomat 169:-",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
+      "text": "Stängt"
      },
      {
       "text": "Specialita dello Chef: Spaghetti e Vongole – spaghetti med färska hjärtmusslor, vitlök, olivolja, persilja och en touch av vitt vin 199-",
@@ -2872,34 +2532,28 @@
       ]
      },
      {
-      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
+      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Välj mellan: panerad kycklinglårfilé, räkor eller Mozzarella di Bufala DOC 155:-",
       "types": [
-       "pasta",
+       "kyckling",
        "sallad"
       ]
      },
      {
-      "text": "Pizza Capricciosa – mozzarella, tomatsås, kokt skinka, svamp, ruccola och Grana Padano 159:-",
+      "text": "Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
       "types": [
-       "kott",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Pizza Ventricina – mozzarella, tomatsås, stark salami, ruccola och Grana Padano 159:-",
+      "types": [
        "pasta"
       ]
      }
     ],
     "thu": [
      {
-      "text": "Pasta Diavolo – piripiri, paprika, gräddig köttfärssås 155:-",
-      "types": [
-       "kott",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Carbonara – pasta med bacon, äggula, grädde, svartpeppar och Grana Padano 159:-",
-      "types": [
-       "kott",
-       "pasta"
-      ]
+      "text": "Stängt"
      },
      {
       "text": "Specialita dello Chef: Spaghetti e Vongole – spaghetti med färska hjärtmusslor, vitlök, olivolja, persilja och en touch av vitt vin 199-",
@@ -2908,33 +2562,28 @@
       ]
      },
      {
-      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
+      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Välj mellan: panerad kycklinglårfilé, räkor eller Mozzarella di Bufala DOC 155:-",
       "types": [
-       "pasta",
+       "kyckling",
        "sallad"
       ]
      },
      {
-      "text": "Pizza Capricciosa – mozzarella, tomatsås, kokt skinka, svamp, ruccola och Grana Padano 159:-",
+      "text": "Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
       "types": [
-       "kott",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Pizza Ventricina – mozzarella, tomatsås, stark salami, ruccola och Grana Padano 159:-",
+      "types": [
        "pasta"
       ]
      }
     ],
     "fri": [
      {
-      "text": "Risotto al Parmigiano – krämig risotto med parmesan, serverad med krispigt bacon 155:-",
-      "types": [
-       "kott",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Scaloppina al Limone – kycklingscaloppine i en mild citronsås, serverad med timjankryddad potatis 169:-",
-      "types": [
-       "kyckling"
-      ]
+      "text": "Stängt"
      },
      {
       "text": "Specialita dello Chef: Spaghetti e Vongole – spaghetti med färska hjärtmusslor, vitlök, olivolja, persilja och en touch av vitt vin 199-",
@@ -2943,16 +2592,21 @@
       ]
      },
      {
-      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
+      "text": "Insalata della Casa – blandsallad, kronärtskockor, solrosfrön, oliver, Grana Padano Välj mellan: panerad kycklinglårfilé, räkor eller Mozzarella di Bufala DOC 155:-",
       "types": [
-       "pasta",
+       "kyckling",
        "sallad"
       ]
      },
      {
-      "text": "Pizza Capricciosa – mozzarella, tomatsås, kokt skinka, svamp, ruccola och Grana Padano 159:-",
+      "text": "Pizza Margherita – med mozzarella, tomatsås och basilika och Grana Padano 149:-",
       "types": [
-       "kott",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Pizza Ventricina – mozzarella, tomatsås, stark salami, ruccola och Grana Padano 159:-",
+      "types": [
        "pasta"
       ]
      }
@@ -2972,127 +2626,8 @@
    "lunch_hours": "11.00–13.30",
    "cuisine": "Varierat",
    "static_menu": false,
-   "days": {
-    "wed": [
-     {
-      "text": "Street food: Chili lime bakad lax med ris, & korianderslaw",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Nordic: Köttbullar(fläsk), gräddsås, potatispuré, rårörda lingon, pressgurka",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Greens: Miso glazed aubergine – Serveras med ris, sesamfrön och sallad",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "sallad"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Street food: \"Karaage\" friterad kyckling gochujangdipp, sesam, ris",
-      "types": [
-       "kyckling"
-      ]
-     },
-     {
-      "text": "Nordic: Havets wallenbergare, skirat smör, ärtor, rårörda lingon, potatispuré",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "kott"
-      ]
-     },
-     {
-      "text": "Greens: Veganlasagne med tomat och rödlöksallad",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta",
-       "sallad"
-      ]
-     }
-    ],
-    "mon": [
-     {
-      "text": "Street food: Panang Curry, kyckling, kokosgrädde, limeblad, basmatiris & koriander",
-      "types": [
-       "kyckling",
-       "gryta"
-      ]
-     },
-     {
-      "text": "Nordic: Lättrimmad fisk, dillkokt potatis, skaldjursås, ärtor & citron",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Greens: Mapo tofu – Kinesisk kryddig tofugryta med ris",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "gryta"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Street food: Tacofredag (fläsk) med tillbehör",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Nordic: Bakad fångst med frasigt örttäcke,jansson potatis, & skaldjurssås",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Greens: Pulled oumph burger, dressing, & rostad potatis",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "burgare"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Street food: Gulasch, fläskkött, tomat, morot kokt potatis & gräddfil",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Nordic: Panerad fisk, dansk remouladsås, citron & potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Greens: Pasta\"arrabbiata\", linser, chili, ruccola & basilikaolja",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "ValidationError: parser returned no dishes for any weekday",
    "stale_week": null
   },
   {
@@ -3106,295 +2641,8 @@
    "lunch_hours": "",
    "cuisine": "Varierat",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "Dagens Kött",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Pytt Bellman – Stekt ägg/ Rödbetor/ Saltgurka/ Persilja",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "\" Pytt Bellman\" (Swedish Meat Casserole)",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Dagens Fisk",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Sesambakad Lax – Broccoli/ Teriyakisås/ Salladslök/ Jasmin Ris",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Dagens Vegetariska",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Kantarell Pytt i Panna – Stekt Ägg/ Rödbetor/ Saltgurka/ Persilja",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Chanterelle Pytt i Panna",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Caesarsallad med Kyckling och Bacon eller med Räkor",
-      "types": [
-       "kott",
-       "kyckling",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Wokade nudlar med Kyckling eller Tofu",
-      "types": [
-       "kyckling",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "En Tallrik med Sallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Kyckling Kadai Masala – Kycklingfile/ Currysås/ Paprika/ Morot/ Raita/ Ris",
-      "types": [
-       "kyckling",
-       "gryta"
-      ]
-     },
-     {
-      "text": "Pocherad Dagens Fångst – Smör/ Räkor/ Pepparrot/ Ägg/ Dill/ Kokt Potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Pasta Pesto – Tortellini/ Vegofärs/ Basilika/ Grönsaker/ Grana Padano",
-      "types": [
-       "pasta"
-      ]
-     },
-     {
-      "text": "Pasta Pesto",
-      "types": [
-       "pasta"
-      ]
-     },
-     {
-      "text": "Caesarsallad med Kyckling och Bacon eller med Räkor",
-      "types": [
-       "kott",
-       "kyckling",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Wokade nudlar med Kyckling eller Tofu",
-      "types": [
-       "kyckling",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "En Tallrik med Sallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Lasagne al Forno – Tomatsås/ Tomatsallad/ Aioli/ Plocksallad/ Grana Padano",
-      "types": [
-       "pasta",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Lasagne al Forno",
-      "types": [
-       "pasta"
-      ]
-     },
-     {
-      "text": "Panko Stekt Fisk – Kall Räk och Dillsås/ Gröna Ärtor/ Citron/ Kokt Potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Panko-crusted fish",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Vegetarisk Lasagne – Tomatsås/ Tomatsallad/ Aioli/ Plocksallad/ Grana Padano",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Caesarsallad med Kyckling och Bacon eller med Räkor",
-      "types": [
-       "kott",
-       "kyckling",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Wokade nudlar med Kyckling eller Tofu",
-      "types": [
-       "kyckling",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "En Tallrik med Sallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Högrevsburgare – Bacon/ Ost/ Brioche/ Dressing/ Sallad/ Gurka/ Pommes",
-      "types": [
-       "kott",
-       "sallad",
-       "burgare"
-      ]
-     },
-     {
-      "text": "Asiatisk Fisksoppa – Kokosmjölk/ Räkor/ Surimi/ Grönsaker/ Koriander/ Ris",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "soppa"
-      ]
-     },
-     {
-      "text": "Vego-Burgare – Ost/ Brioche/ Dressing/ Sallad/ Gurka/ Pommes",
-      "types": [
-       "sallad",
-       "burgare"
-      ]
-     },
-     {
-      "text": "Veggie Burger",
-      "types": [
-       "burgare"
-      ]
-     },
-     {
-      "text": "Caesarsallad med Kyckling och Bacon eller med Räkor",
-      "types": [
-       "kott",
-       "kyckling",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Wokade nudlar med Kyckling eller Tofu",
-      "types": [
-       "kyckling",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "En Tallrik med Sallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Kalv Wallenbergare – Smör/ Lingon/ Gröna Ärtor/ Persilja/ Potatis pure",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Wallenbergare (Veal Patties)",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Bakad Fisk – Skaldjurssås/ Smörsauterad Kål/ Dill/ Kokt Potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Mutter Paneer – Currysås/ Ost/ Grönsaker/ Raita/ Koriander/ Ris",
-      "types": [
-       "gryta"
-      ]
-     },
-     {
-      "text": "Mutter Paneer"
-     },
-     {
-      "text": "Caesarsallad med Kyckling och Bacon eller med Räkor",
-      "types": [
-       "kott",
-       "kyckling",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Wokade nudlar med Kyckling eller Tofu",
-      "types": [
-       "kyckling",
-       "nudlar"
-      ]
-     },
-     {
-      "text": "En Tallrik med Sallad",
-      "types": [
-       "sallad"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "ValidationError: parser returned no dishes for any weekday",
    "stale_week": null
   },
   {
@@ -3411,31 +2659,23 @@
    "days": {
     "mon": [
      {
-      "text": "Wallenbergare med potatismos, gräddsås, lingon och ärtor",
+      "text": "Köttbullar med gräddsås, potatismos, pressgurka och lingonsylt",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Sprödbakad dagens fångst med västkustcréme, potatis och citron",
+      "text": "Sprödbakad koljafilé med rom & dillsås, potatis och citron",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Köttgryta med curry, fläskkött, lök, paprika, grädde serveras med ris",
-      "types": [
-       "kott",
-       "gryta"
-      ]
-     },
-     {
-      "text": "Vegetarisk lasagne",
+      "text": "Vegetarisk chili sin carne serveras med ris",
       "tag": "veg",
       "types": [
-       "veg",
-       "pasta"
+       "veg"
       ]
      },
      {
@@ -3453,7 +2693,7 @@
       ]
      },
      {
-      "text": "Pocherad dagens fångst i räksås serveras med duchesse potatis",
+      "text": "Pocherad kolja i persiljesås serveras med duchesse potatis",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -3463,13 +2703,6 @@
       "text": "Stekt fläsk med löksås & kokt potatis",
       "types": [
        "kott"
-      ]
-     },
-     {
-      "text": "Gaeng koa sapparot, kyckling, rödcurry, kokosmjölk, paprika, ananas, limeblad serveras med ris",
-      "types": [
-       "kyckling",
-       "gryta"
       ]
      },
      {
@@ -3494,38 +2727,24 @@
     ],
     "wed": [
      {
-      "text": "Viltfärsbiff med råstekt potatis, kantarellsås, vinbärsgelé",
+      "text": "Pannbiff med löksås serveras med potatismos, lingonsylt",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Smörstekt dagens fångst med kall rom & dillsås, potatis, rostade rödbetor och citron",
+      "text": "Stekt Dagens fångst med skagencremé, potatis, och citron",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Kebabbuffé med kött, kyckling, pommes frites, sallad och dressing",
-      "types": [
-       "kott",
-       "kyckling",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Spaghetti carbonara",
-      "types": [
-       "pasta"
-      ]
-     },
-     {
-      "text": "Vegetarisk, falafel, pommes frites, sallad och dressing",
+      "text": "Vegetarisk, tryffelpasta med vin, svamp toppas med pinjenötter",
       "tag": "veg",
       "types": [
        "veg",
-       "sallad"
+       "pasta"
       ]
      },
      {
@@ -3535,76 +2754,23 @@
       ]
      },
      {
-      "text": "Idag bjuder vi på chokladpudding med vispad grädde"
+      "text": "idag bjuder vi på dessert"
      }
     ],
     "thu": [
      {
-      "text": "Biffstroganoff serveras med ris och pressgurka",
-      "types": [
-       "kott"
-      ]
+      "text": "Stängt"
      },
      {
-      "text": "Stekt dagens fångst med Dansk remouladsås, potatis och citron",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Soppbuffé, ärtsoppa, fisk & skaldjurs soppa och hemlagade pannkakor med sylt & grädde",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "soppa"
-      ]
-     },
-     {
-      "text": "Lasagne al forno",
-      "types": [
-       "pasta"
-      ]
-     },
-     {
-      "text": "Vegetarisk, broccolisoppa, pannkakor med sylt & grädde",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "soppa"
-      ]
-     },
-     {
-      "text": "Färdiga sallader",
-      "types": [
-       "sallad"
-      ]
+      "text": "God Jul Önskar vi på Bror & Bord"
      }
     ],
     "fri": [
      {
-      "text": "Schnitzel serveras med pommes frites, bearnaise och ärtor",
-      "types": [
-       "kott"
-      ]
+      "text": "Stängt"
      },
      {
-      "text": "Ugnstekt laxfilé med skagensås, potatis och citron",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "vegetarisk, Tryffelpasta med vin, svamp toppas med pinjenötter",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Idag bjuder vi på pannacotta med skogsbär"
+      "text": "Vi öppnar igen måndagen 28 december"
      }
     ]
    },
@@ -3622,8 +2788,226 @@
    "lunch_hours": "Mån–fre 11.00–14.00",
    "cuisine": "Indiskt",
    "static_menu": true,
-   "days": {},
-   "error": "FetchError: failed to fetch https://gowrirestaurang.se/lunch after 3 attempts: HTTPSConnectionPool(host='gowrirestaurang.se', port=443): Max retries exceeded with url: /lunch (Caused by NewConnectionError(\"HTTPSConnection(host='gowrirestaurang.se', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "days": {
+    "mon": [
+     {
+      "text": "Chicken Vindaloo (STARK) – Marinerad grillad kycklingfilé med chili,Lök,tomat",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Chicken Tikka (MILD) – Marinerad grillad kycklingfilé i en krämig sås gjord på färska tomater, lök, vitlök, ingefära.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "KYCKLINGLEVER – Kycklinglever tillagad med lök, vitlök, ingefära och curry, chili, tomat.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "VEGETARISKA RÄTTER – Utbud av olika vegetariska rätter. Fråga kocken för dagens veg.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     },
+     {
+      "text": "Lammgryta, (Stark/Mild) – Tillagad med egen kryddblandning, smak från Sri Lanka.",
+      "types": [
+       "kott",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Fiskgryta – Traditionel indisk fiskgryta tillagad på sejfilé.",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "gryta"
+      ]
+     }
+    ],
+    "tue": [
+     {
+      "text": "KYCKLING CURRY (STARK) – Kyckling med curry, ingefära, vitlök, kummin, koriander, gurkmeja, kokosmjölk och grädde.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "KYCKLING PEPPER (MILD) – Kycklingfilé med svartpeppar, grädde, kokosmjölk, champinjoner, paprika och vetemjöl.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "KYCKLINGLEVER – Kycklinglever tillagad med lök, vitlök, ingefära och curry, chili, tomat.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "VEGETARISKA RÄTTER – Utbud av olika vegetariska rätter. Fråga kocken för dagens veg.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     },
+     {
+      "text": "OXGRYTA – Oxgryta tillagad med chili, curry, tomat och egen kryddmix.",
+      "types": [
+       "gryta"
+      ]
+     },
+     {
+      "text": "Fiskgryta – Traditionel indisk fiskgryta tillagad på sejfilé.",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "gryta"
+      ]
+     }
+    ],
+    "wed": [
+     {
+      "text": "KYCKLING MASALA – Kycklingfilé med chilli, vitlök, färsk ingefära, tomat, kokosmjöl och många andra kryddor.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "KYCKLING KHORMA – Kycklingfilé med gräddsås, curry, grön chili, maizena, yoghurt och paprika.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "KYCKLINGLEVER – Kycklinglever tillagad med lök, vitlök, ingefära och curry, chili, tomat.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "VEGETARISKA RÄTTER – Utbud av olika vegetariska rätter. Fråga kocken för dagens veg.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     },
+     {
+      "text": "Köttfärssås – Köttfärsås på indiska kryddor",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Fiskgryta – Traditionel indisk fiskgryta tillagad på sejfilé.",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "gryta"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "Chicken Vindaloo (STARK) – Marinerad grillad kycklingfilé med chili,Lök,tomat",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "BUTTER KYCKLING – Kycklingfile tillagad med färska tomater, smör och malda cashewnötter, kokos, egna kryddor.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "KYCKLINGLEVER – Kycklinglever tillagad med lök, vitlök, ingefära och curry, chili, tomat.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "VEGETARISKA RÄTTER – Utbud av olika vegetariska rätter. Fråga kocken för dagens veg.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     },
+     {
+      "text": "OXGRYTA – Oxgryta tillagad med chili, curry, tomat och egen kryddmix.",
+      "types": [
+       "gryta"
+      ]
+     },
+     {
+      "text": "Fiskgryta – Traditionel indisk fiskgryta tillagad på sejfilé.",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "gryta"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "MADRAS CHILI KYCKLING – Marinerad grillad kycklingfilé i egengjord cashewnötssås (vitlök, grön chilli, färsk koriander, malda cashewnötter och yogurt).",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "KYCKLING KHORMA – Kycklingfilé med gräddsås, curry, grön chili, maizena, yoghurt och paprika.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "KYCKLINGLEVER – Kycklinglever tillagad med lök, vitlök, ingefära och curry, chili, tomat.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "VEGETARISKA RÄTTER – Utbud av olika vegetariska rätter. Fråga kocken för dagens veg.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     },
+     {
+      "text": "Köttfärssås på indiskvis (Mild) – Mincedmeat sauce cooked in indian manner",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Fiskgryta – Traditionel indisk fiskgryta tillagad på sejfilé.",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "gryta"
+      ]
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
@@ -3637,8 +3021,150 @@
    "lunch_hours": "",
    "cuisine": "Indiskt",
    "static_menu": true,
-   "days": {},
-   "error": "FetchError: failed to fetch https://www.lahorimasala.se/lunch-meny after 3 attempts: HTTPSConnectionPool(host='www.lahorimasala.se', port=443): Max retries exceeded with url: /lunch-meny (Caused by NewConnectionError(\"HTTPSConnection(host='www.lahorimasala.se', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "days": {
+    "mon": [
+     {
+      "text": "Chicken Tikka Masala – Grillad kycklingfile tillagad med kryddor i en mild krämig kokosmjolk sås.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Beef Vindaloo – Biff bitar tillsammans med kryddig vindaloo sås.",
+      "types": [
+       "kott",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Tandoori Chicken – Grillad kyckling med ben,marinerad i yogurt, kryddor och bockhornsklöver.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "Sabzi Thali – En smakfull blandning av vegetariska rätter. Nya rätter varje dag. (Går att få vegansk).",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "tue": [
+     {
+      "text": "Chicken Kadhai (Laktosfri) – Kycklingfilé tillagad med kryddor paprika,lök, grön chili och koriander.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "Achaar Gosht – Lammgryta med pickels mynta och kokosmjölk.",
+      "types": [
+       "kott",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Tandoori Chicken – Grillad kyckling med ben marinerad i yogurt,kryddor och bockhornsklöver.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "Sabzi Thali – En smakfull blandning av vegetariska rätter. Nya rätter varje dag. (Går att få vegansk)",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "wed": [
+     {
+      "text": "Butter Chicken – Klassisk butter chicken. Grillade bitar av kycklingfilé tillagat i en gräddig tomatsås med smör, ghee, grädde och milda kryddor.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "Beef Chilli Masala – Biff bitar tillagade i en mustig och kryddig sås gjord på vitlök, chili och paprika.",
+      "types": [
+       "kott",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Tandoori Chicken – Grillad kyckling med ben,marinerad i yogurt, kryddor och bockhornsklöver.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "Sabzi Thali – En smakfull blandning av vegetariska rätter. Nya rätter varje dag. (Går att få vegansk)",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "Chicken Kohlapuri – Kycklingfilé tillagad med Kolhapuri masala samt kokosmjölk, citronsaft och röd chili.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Lamm Khatta Meetha – Lammbitar tillagad med lime,apelsin i en kryddig sås.",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Tandoori Chicken – Grillad kyckling med ben, marinerad i yogurt, kryddor och bockhornsklöver.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "Sabzi Thali – En smakfull blandning av vegetariska rätter. Nya rätter varje dag. (Går att få vegansk)",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "Chicken Palak – Kycklingfilé med spenat, bockhornsklöver, färsk ingefära, vitlök och grön chili.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "Beef Madras – Beefgryta tillagad med Madras speciell masala och kokosmjölk.",
+      "types": [
+       "kott",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Tandoori Chicken – Grillad kyckling med ben,marinerad i yogurt, kryddor och bockhornsklöver.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "Sabzi Thali – En smakfull blandning av vegetariska rätter. Nya rätter varje dag. (Går att få vegansk)",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
@@ -3668,29 +3194,14 @@
       ]
      },
      {
-      "text": "18/12 – Mexikansk grönsaksbiff med rostad majs",
+      "text": "Vegoprinsar med senapsås",
       "tag": "veg",
       "types": [
        "veg"
       ]
      },
      {
-      "text": "21-22/12 – Vegoprinsar med senapsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "18/12 – Sallad med varmrökt lax och krämig grönkål",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     },
-     {
-      "text": "21-22/12 – Sallad med rostbiff samt äpple-& pepparrotscrème",
+      "text": "Sallad med rostbiff samt äpple-& pepparrotscrème",
       "types": [
        "kott",
        "sallad"
@@ -3709,29 +3220,14 @@
       ]
      },
      {
-      "text": "18/12 – Mexikansk grönsaksbiff med rostad majs",
+      "text": "Vegoprinsar med senapsås",
       "tag": "veg",
       "types": [
        "veg"
       ]
      },
      {
-      "text": "21-22/12 – Vegoprinsar med senapsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "18/12 – Sallad med varmrökt lax och krämig grönkål",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     },
-     {
-      "text": "21-22/12 – Sallad med rostbiff samt äpple-& pepparrotscrème",
+      "text": "Sallad med rostbiff samt äpple-& pepparrotscrème",
       "types": [
        "kott",
        "sallad"
@@ -3743,29 +3239,14 @@
       "text": "STÄNGT"
      },
      {
-      "text": "18/12 – Mexikansk grönsaksbiff med rostad majs",
+      "text": "Vegoprinsar med senapsås",
       "tag": "veg",
       "types": [
        "veg"
       ]
      },
      {
-      "text": "21-22/12 – Vegoprinsar med senapsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "18/12 – Sallad med varmrökt lax och krämig grönkål",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     },
-     {
-      "text": "21-22/12 – Sallad med rostbiff samt äpple-& pepparrotscrème",
+      "text": "Sallad med rostbiff samt äpple-& pepparrotscrème",
       "types": [
        "kott",
        "sallad"
@@ -3777,32 +3258,14 @@
       "text": "STÄNGT"
      },
      {
-      "text": "JULAFTON"
-     },
-     {
-      "text": "18/12 – Mexikansk grönsaksbiff med rostad majs",
+      "text": "Vegoprinsar med senapsås",
       "tag": "veg",
       "types": [
        "veg"
       ]
      },
      {
-      "text": "21-22/12 – Vegoprinsar med senapsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "18/12 – Sallad med varmrökt lax och krämig grönkål",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     },
-     {
-      "text": "21-22/12 – Sallad med rostbiff samt äpple-& pepparrotscrème",
+      "text": "Sallad med rostbiff samt äpple-& pepparrotscrème",
       "types": [
        "kott",
        "sallad"
@@ -3811,44 +3274,17 @@
     ],
     "fri": [
      {
-      "text": "Laxburgare med bröd, picklad gurka och chilisesamdressing",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "burgare"
-      ]
+      "text": "STÄNGT"
      },
      {
-      "text": "Kycklinggryta med citron och ris",
-      "types": [
-       "kyckling",
-       "gryta"
-      ]
-     },
-     {
-      "text": "18/12 – Mexikansk grönsaksbiff med rostad majs",
+      "text": "Vegoprinsar med senapsås",
       "tag": "veg",
       "types": [
        "veg"
       ]
      },
      {
-      "text": "21-22/12 – Vegoprinsar med senapsås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "18/12 – Sallad med varmrökt lax och krämig grönkål",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     },
-     {
-      "text": "21-22/12 – Sallad med rostbiff samt äpple-& pepparrotscrème",
+      "text": "Sallad med rostbiff samt äpple-& pepparrotscrème",
       "types": [
        "kott",
        "sallad"
@@ -3885,56 +3321,8 @@
    "lunch_hours": "07.45–16.00 (fre –15.00)",
    "cuisine": "Vegetariskt",
    "static_menu": false,
-   "days": {
-    "fri": [
-     {
-      "text": "Rödbetsbiff, potatisgratäng & rödvinssås",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "mon": [
-     {
-      "text": "Pasta, veg bolognese & ruccolapesto",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Vegetarisk moussaka, sojafärs,potatis, aubergine & bechamel",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Grönsaksbiffar biffar, risnudlar, sesam, citrus, koriander & chilimajo",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "nudlar"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Vegetarisk Jansson, vegobullar, vegoprins & rödkål",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "ValidationError: parser returned no dishes for any weekday",
    "stale_week": null
   },
   {
@@ -3951,154 +3339,27 @@
    "days": {
     "mon": [
      {
-      "text": "Klassisk wallenbergare på kalvfärs serveras med gräddsås, lingonsylt & kokt potatis",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Pocherad rödspättafilé serveras med dillhollandaisesås och kokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Pasta bolognese på nötfärs serveras med grana padano & rucola",
-      "types": [
-       "kott",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Vegetarisk pasta pesto med grillade grönsaker i krämig pestosås toppas med riven grana padano & rucola",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Husets kebabtallrik serveras med het sås, sallad och pommes frites",
-      "types": [
-       "sallad"
-      ]
+      "text": "Meny kommer"
      }
     ],
     "tue": [
      {
-      "text": "🎅 APTITGÅRDENS JULBUFFÈ! 🎅"
+      "text": "Meny kommer"
      }
     ],
     "wed": [
      {
-      "text": "Husets schnitzel serveras med rödvinssås , gröna ärtor och stekt kulpotatis",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Sprödbakad kummelfilè serveras med skirat smör & gröna ärtor",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Lasagne Al Forno serveras med tomat & rödlökssallad",
-      "types": [
-       "pasta",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Vegetarisk pasta pesto med grillade grönsaker i krämig pestosås toppas med riven grana padano & rucola",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Husets kebabtallrik serveras med het sås, sallad och pommes frites",
-      "types": [
-       "sallad"
-      ]
+      "text": "Meny kommer"
      }
     ],
     "thu": [
      {
-      "text": "Italiensk kalvfärsbiff serveras med soltorkad tomat & basilikasås och parmesangratinerad kulpotatis",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Stekt enkelpanerad kummelfilè serveras med citruscremè & kokt potatis",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Pasta med räkor, purjolök och fänkål i krämig saffransås",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Vegetarisk pasta pesto med grillade grönsaker i krämig pestosås toppas med riven grana padano & rucola",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Husets kebabtallrik serveras med het sås, sallad och pommes frites",
-      "types": [
-       "sallad"
-      ]
+      "text": "Meny kommer"
      }
     ],
     "fri": [
      {
-      "text": "Stekt fläsknoisette serveras med bearnaisesås och cajunkryddad klyftpotatis",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Saffran & vitlöksdoftande fiskgryta serveras med buljongkokt ris",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "gryta",
-       "soppa"
-      ]
-     },
-     {
-      "text": "Pasta med strimlad fläskfilè & grönsaker i krämig pepparsås",
-      "types": [
-       "kott",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Vegetarisk pasta pesto med grillade grönsaker i krämig pestosås toppas med riven grana padano & rucola",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Husets kebabtallrik serveras med het sås, sallad och pommes frites",
-      "types": [
-       "sallad"
-      ]
+      "text": "Meny kommer"
      }
     ]
    },
@@ -4243,32 +3504,8 @@
    "lunch_hours": "11.00–13.30",
    "cuisine": "Husmanskost",
    "static_menu": false,
-   "days": {
-    "fri": [
-     {
-      "text": "KÖTT: Friterad kyckling med pommes frites, guacamole & tomatsalsa (G)",
-      "types": [
-       "kott",
-       "kyckling"
-      ]
-     },
-     {
-      "text": "FISK: Sotad tonfisk med tortillas, tomatsalsa, guacamole & picklad lök",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "VEG: Friterad fetaost med pommes frites, guacamole & tomatsalsa (G)",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "ValidationError: parser returned no dishes for any weekday",
    "stale_week": null
   },
   {
@@ -4297,87 +3534,8 @@
    "lunch_hours": "11.00–13.30",
    "cuisine": "Varierat",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "Krämig vegetarisk gryta med ostronskivling & vegobitar serveras med ris",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "gryta"
-      ]
-     },
-     {
-      "text": "Kåldolmar med koktpotatis gräddsås med hint av nejlika samt lingon & apelsinkompott",
-      "types": [
-       "kott"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Potatis & purjolökssoppa serveras med friterad svamp & ädelost-vårrulle",
-      "types": [
-       "soppa"
-      ]
-     },
-     {
-      "text": "Brasiliansk Feijoada på fläsk och chorizo med bönor syrad rödkålsallad samt gräddfil och ris",
-      "types": [
-       "kott",
-       "sallad"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Vegetarisk färsbiff med smak av kryddpeppar gräddkokt savoykål & rostad potatis",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Ugnsbakad fiskfilé med ost & senapstäcke serveras med rostade rotfrukter & örtcreme",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Falafel serveras med tabbouleh hummus & klyftpotatis",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     },
-     {
-      "text": "Kryddig marockansk fiskgryta med doft av kanel & spiskummin serveras med couscous",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "gryta"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Senapsrostade betor serveras med potatismos honungsbrynt smör samt grönkålssallad med getost & rostade frön",
-      "types": [
-       "sallad"
-      ]
-     },
-     {
-      "text": "Julmustkyckling serveras med rostad potatis & haricots verts",
-      "types": [
-       "kyckling"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "ValidationError: parser returned no dishes for any weekday",
    "stale_week": null
   },
   {
@@ -4675,41 +3833,41 @@
    "days": {
     "mon": [
      {
-      "text": "Tikka masala med kikärtor, blomkål, ingefära, gurkmeja och koriandertopping",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "gryta"
-      ]
-     },
-     {
-      "text": "Grillad fläskkarré ”Chili Spice” med syrlig coleslaw, salsa diablo och klyftpotatis",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Kyckling Provençale med rödvinssås, vitlök, vispat örtsmör och råstekt potatis",
-      "types": [
-       "kyckling"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Gnocchi di patate med jordärtskocka, tryffeldoft, grönkål, mandel, grädde och lagrad ost",
+      "text": "Pizza Bianco ”Scrocchiarella” med färskost, mozzarella, svamp, zucchini och pestotopping",
       "types": [
        "pasta"
       ]
      },
      {
-      "text": "Kyckling med rostad sesam, svart risvinägerglaze, bang bang-dressing och sticky rice",
+      "text": "Grillad kyckling med tryffeldressing, fänkålssallad och persiljepotatis",
       "types": [
-       "kyckling"
+       "kyckling",
+       "sallad"
       ]
      },
      {
-      "text": "Dagens fångst med skaldjurssås, morotscrudité, lagrad ost och krossad potatis",
+      "text": "Chorizo med tomat, chili, lagrad ost och patatas bravas",
+      "types": [
+       "kott"
+      ]
+     }
+    ],
+    "tue": [
+     {
+      "text": "Tisdag – OBS! Vi stänger kl. 13.00"
+     },
+     {
+      "text": "Zucchiniplättar ”Greek Style” med fetaost, yoghurt, persilja och kärlek"
+     },
+     {
+      "text": "Koreansk fläsksida ”Toplessburgare” med gochujangglaze, umamimajo, syrad gurka och ris",
+      "types": [
+       "kott",
+       "burgare"
+      ]
+     },
+     {
+      "text": "Regnbågslax med Västerbottenkräm, bakade morötter, dill och kokt potatis",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -4718,56 +3876,16 @@
     ],
     "wed": [
      {
-      "text": "Sötpotatis ”Kakiage” med teriyaki, yuzumajo, pak choi, strimlade morötter och sesamkryddat ris"
+      "text": "NU TAR KÖKET JULLEDIGT! 🎅❤️"
      },
      {
-      "text": "Mixed grill – goda korvar, grillat fläskkött och grillad broccoli med chilibearnaise och klyftpotatis",
-      "types": [
-       "kott"
-      ]
+      "text": "Vi håller stängt 23/12–6/1 och passar på att vila slevar, kockar, kallskänkor och smaklökar."
      },
      {
-      "text": "Pasta med salami, fetaost, soltorkad tomat, grädde, ruccola och padano ost",
-      "types": [
-       "pasta"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Jullunch – All Inclusive. OBS! 199:-"
+      "text": "Tack för alla fina lunchstunder under året!"
      },
      {
-      "text": "Njut av ett härligt julbord med roliga sillar, ägghalvor, olika sorters lax, juliga sallader och ett dignande småvarmt. Vi avslutar självklart med vårt generösa gottebord fyllt med julens alla söta frestelser!",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "sallad"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Vegetariska vårrullar med chilidipp, koriander, kål och glasnudelsallad",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Kyckling ”Thai Style” med röd curry, kokosgrädde, limeblad, koriander och jasminris",
-      "types": [
-       "kyckling",
-       "gryta"
-      ]
-     },
-     {
-      "text": "Fläskschnitzel med pepparsås, rostad potatis och tomatsallad",
-      "types": [
-       "kott",
-       "sallad"
-      ]
+      "text": "Vi önskar er en riktigt härlig jul och ett gott nytt år. Den 7 januari är vi tillbaka med nya krafter och laddade kastruller! 🎄✨"
      }
     ]
    },
