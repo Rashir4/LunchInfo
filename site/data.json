@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "week": 52,
- "generated_at": "2026-12-21T12:29:39+00:00",
+ "generated_at": "2026-12-22T12:20:09+00:00",
  "anchor": "Lennart Torstenssonsgatan, Göteborg",
  "restaurants": [
   {
@@ -346,7 +346,7 @@
    "days": {
     "tue": [
      {
-      "text": "Dagens Fångst 165 kr – Fisk- & skaldjursgryta med citronsås & kokt potatis.",
+      "text": "Dagens Fångst 165 kr – Fisk- & skaldjursgryta med hummersås & rostad potatis.",
       "tag": "fisk",
       "types": [
        "fisk",
@@ -363,7 +363,7 @@
     ],
     "wed": [
      {
-      "text": "Dagens fångst 165 kr – Dagens fångst serveras med ört- & smörslungad potatis, ostronskivling, champagnesås & äppelsyrad fänkål.",
+      "text": "Dagens fångst 165 kr – 23/12 Stängt",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -379,7 +379,7 @@
     ],
     "thu": [
      {
-      "text": "Dagens fångst 165 kr – Dagens fångst serveras med potatisstomp, ärtpuré, musselvelouté & lättpicklad rödlök.",
+      "text": "Dagens fångst 165 kr – 24/12 Stängt",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -395,7 +395,7 @@
     ],
     "fri": [
      {
-      "text": "Dagens fångst 165 kr – Dagens fångst serveras med dillslungad potatis, gröna ärtor, färskriven pepparrot & brynt smör.",
+      "text": "Dagens fångst 165 kr – 25/12 Stängt",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -632,124 +632,118 @@
    "days": {
     "tue": [
      {
-      "text": "HELTSTEKT FLÄSKYTTERFILÉ 149 KR – ratatouillegrönsaker, rödvinssky, vitlökspotatis",
+      "text": "LUNCH ENDAST TISDAG 22/12 – Julstängt resten av veckan"
+     },
+     {
+      "text": "BARRIQUES KLASSISKA KALVKÖTTBULLAR 179 KR – potatispuré, gräddsås, rårörda lingon, pressgurka",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "BARRIQUES KLASSISKA KALVKÖTTBULLAR 179 KR – gräddsås, potatispuré, lingon, pressgurka",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "HAVSÖRING 165 KR – juliennegrönsaker, gräslöksmörsås",
+      "text": "HAVETS WALLENBERGARE 165 KR – brynt smör, citron, sockerärtor, kokt potatis",
       "tag": "fisk",
       "types": [
-       "fisk"
+       "fisk",
+       "kott"
       ]
      },
      {
-      "text": "TORTELLINI FYLLD MED RICOTTA OCH SPENAT 149 KR – basilikakräm, bakad tomat",
+      "text": "BAKAD ROTSELLERI 149 KR – sötpotatispuré, tryffelmajonnäs",
       "tag": "veg",
       "types": [
-       "veg",
-       "pasta"
+       "veg"
       ]
      },
      {
-      "text": "Det lilla extra: BLÅBÄRSKAKA"
+      "text": "Det lilla extra: CHOKLAD- OCH KOKOSBOLL"
      }
     ],
     "wed": [
      {
-      "text": "HELTSTEKT FLÄSKYTTERFILÉ 149 KR – ratatouillegrönsaker, rödvinssky, vitlökspotatis",
+      "text": "LUNCH ENDAST TISDAG 22/12 – Julstängt resten av veckan"
+     },
+     {
+      "text": "BARRIQUES KLASSISKA KALVKÖTTBULLAR 179 KR – potatispuré, gräddsås, rårörda lingon, pressgurka",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "BARRIQUES KLASSISKA KALVKÖTTBULLAR 179 KR – gräddsås, potatispuré, lingon, pressgurka",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "HAVSÖRING 165 KR – juliennegrönsaker, gräslöksmörsås",
+      "text": "HAVETS WALLENBERGARE 165 KR – brynt smör, citron, sockerärtor, kokt potatis",
       "tag": "fisk",
       "types": [
-       "fisk"
+       "fisk",
+       "kott"
       ]
      },
      {
-      "text": "TORTELLINI FYLLD MED RICOTTA OCH SPENAT 149 KR – basilikakräm, bakad tomat",
+      "text": "BAKAD ROTSELLERI 149 KR – sötpotatispuré, tryffelmajonnäs",
       "tag": "veg",
       "types": [
-       "veg",
-       "pasta"
+       "veg"
       ]
      },
      {
-      "text": "Det lilla extra: BLÅBÄRSDESSERT MED VANILJCRÈME – honungsrostad havre"
+      "text": "Det lilla extra: JULSTÄNGT"
      }
     ],
     "thu": [
      {
-      "text": "FLANKSTEK 149 KR – haricots verts, rödvinssky, ugnsbakad potatis"
+      "text": "JULSTÄNGT"
      },
      {
-      "text": "BARRIQUES KLASSISKA KALVKÖTTBULLAR 179 KR – gräddsås, potatispuré, lingon, pressgurka",
+      "text": "BARRIQUES KLASSISKA KALVKÖTTBULLAR 179 KR – potatispuré, gräddsås, rårörda lingon, pressgurka",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "HAVSÖRING 165 KR – juliennegrönsaker, gräslöksmörsås",
+      "text": "HAVETS WALLENBERGARE 165 KR – brynt smör, citron, sockerärtor, kokt potatis",
       "tag": "fisk",
       "types": [
-       "fisk"
+       "fisk",
+       "kott"
       ]
      },
      {
-      "text": "TORTELLINI FYLLD MED RICOTTA OCH SPENAT 149 KR – basilikakräm, bakad tomat",
+      "text": "BAKAD ROTSELLERI 149 KR – sötpotatispuré, tryffelmajonnäs",
       "tag": "veg",
       "types": [
-       "veg",
-       "pasta"
+       "veg"
       ]
      },
      {
-      "text": "Det lilla extra: VÅFFLOR – grädde och hallonsylt"
+      "text": "Det lilla extra: JULSTÄNGT"
      }
     ],
     "fri": [
      {
-      "text": "FLANKSTEK 149 KR – haricots verts, rödvinssky, ugnsbakad potatis"
+      "text": "JULSTÄNGT"
      },
      {
-      "text": "BARRIQUES KLASSISKA KALVKÖTTBULLAR 179 KR – gräddsås, potatispuré, lingon, pressgurka",
+      "text": "BARRIQUES KLASSISKA KALVKÖTTBULLAR 179 KR – potatispuré, gräddsås, rårörda lingon, pressgurka",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "HAVSÖRING 165 KR – juliennegrönsaker, gräslöksmörsås",
+      "text": "HAVETS WALLENBERGARE 165 KR – brynt smör, citron, sockerärtor, kokt potatis",
       "tag": "fisk",
       "types": [
-       "fisk"
+       "fisk",
+       "kott"
       ]
      },
      {
-      "text": "TORTELLINI FYLLD MED RICOTTA OCH SPENAT 149 KR – basilikakräm, bakad tomat",
+      "text": "BAKAD ROTSELLERI 149 KR – sötpotatispuré, tryffelmajonnäs",
       "tag": "veg",
       "types": [
-       "veg",
-       "pasta"
+       "veg"
       ]
      },
      {
-      "text": "Det lilla extra: MOROTSKAKA"
+      "text": "Det lilla extra: JULSTÄNGT"
      }
     ]
    },
@@ -1254,8 +1248,123 @@
    "lunch_hours": "11.00–15.00",
    "cuisine": "Indiskt",
    "static_menu": false,
-   "days": {},
-   "error": "FetchError: HTTP 403 for https://www.kvartersmenyn.se/rest/15808",
+   "days": {
+    "mon": [
+     {
+      "text": "TIKKA MASALA – Grillad kycklingfilé med rostad paprika och tomater i en krämig sås.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "BAINGAN GOSHT – Lammgryta tillagad med aubergin, lök, tomat och garam masala.",
+      "types": [
+       "kott",
+       "gryta"
+      ]
+     },
+     {
+      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "tue": [
+     {
+      "text": "CHI VINDALOO – Kycklinggryta med ursprung från Goa. – Består av rödvin, vinäger, curryblad och kryddor.",
+      "types": [
+       "kyckling",
+       "gryta"
+      ]
+     },
+     {
+      "text": "GOAN FISH CURRY – Fiskfilégryta med tamarind, kokos, tomat och husets goda kryddor.",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "gryta"
+      ]
+     },
+     {
+      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "wed": [
+     {
+      "text": "KADHAI CHI – Nordindisk kycklinggryta med paprika, salladslök, fänkål, svartpeppar och koriander.",
+      "types": [
+       "kyckling",
+       "gryta",
+       "sallad"
+      ]
+     },
+     {
+      "text": "SAAG GOSHT – Lammgryta tillagad med spenat, bockhornsklöver, vitlök och tomat.",
+      "types": [
+       "kott",
+       "gryta"
+      ]
+     },
+     {
+      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "CHI KALI MIRCH – Kycklingfilé tillagad med lök, tomat, svartpeppar och yoghurt.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "KEEMA MATTER – Lammfärs gryta tillagad med ärtor, tomat och koriander.",
+      "types": [
+       "kott",
+       "gryta"
+      ]
+     },
+     {
+      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "SARSOAN KA TIKKA – Kycklingbröst marinerat med senap, vitlök, vitpeppar, ost och fänkål.",
+      "types": [
+       "kyckling"
+      ]
+     },
+     {
+      "text": "ACHARI GOSHT – Picklesmarinerat lamm med kokos och grön chili.",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
+      "tag": "veg",
+      "types": [
+       "veg"
+      ]
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
@@ -1269,8 +1378,37 @@
    "lunch_hours": "Tis–fre 11.00–14.30 (stängt måndagar)",
    "cuisine": "Varierat",
    "static_menu": false,
-   "days": {},
-   "error": "FetchError: HTTP 403 for https://www.kvartersmenyn.se/rest/17034",
+   "days": {
+    "mon": [
+     {
+      "text": "Stängt"
+     }
+    ],
+    "tue": [
+     {
+      "text": "Jul lunchbuffé"
+     }
+    ],
+    "wed": [
+     {
+      "text": "Vi serverar ingen lunch idag, men caféet håller öppet och erbjuder sallader, smörgåsar och fika. Vi stänger kl. 14.00.",
+      "types": [
+       "sallad"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "Stängt"
+     }
+    ],
+    "fri": [
+     {
+      "text": "Stängt"
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
@@ -1302,112 +1440,17 @@
    "days": {
     "tue": [
      {
-      "text": "Gratinerad koljafilé med skaldjursdoftande vitvinssås samt potatispuré",
+      "text": "Ugnsbakad laxfilé med hollandaisesås samt färsk spenat och grönsaker",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Risotto på grön sparris med hyvlad parmesanost",
+      "text": "Fransk omelett",
       "tag": "veg",
       "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Traktörs köttbullar med gräddsås & rårörda lingon",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Havets Wallenbergare med Skagenröra och potatismos",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "kott"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Oxfärsbiff med champinjon och portvinssås, gröna ärtor och stekt potatis",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Risotto på grön sparris med hyvlad parmesanost",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Traktörs köttbullar med gräddsås & rårörda lingon",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Havets Wallenbergare med Skagenröra och potatismos",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "kott"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Fisksoppa med dagens fångst, curryräkor och färsk spenat samt dessertpaj med vaniljsås",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "gryta",
-       "soppa"
-      ]
-     },
-     {
-      "text": "Risotto på grön sparris med hyvlad parmesanost",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
-      ]
-     },
-     {
-      "text": "Traktörs köttbullar med gräddsås & rårörda lingon",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Havets Wallenbergare med Skagenröra och potatismos",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "kott"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Africana på kycklingbröst med curry, mango chutney, jordnötter, clementiner och banan serveras med basmatiris",
-      "types": [
-       "kyckling",
-       "gryta"
-      ]
-     },
-     {
-      "text": "Risotto på grön sparris med hyvlad parmesanost",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta"
+       "veg"
       ]
      },
      {
@@ -1427,7 +1470,7 @@
     ]
    },
    "error": null,
-   "stale_week": 51
+   "stale_week": null
   },
   {
    "id": "restaurang-c",
@@ -1509,8 +1552,57 @@
    "lunch_hours": "Tis–fre 11.30–15.00",
    "cuisine": "Modern svenskt",
    "static_menu": false,
-   "days": {},
-   "error": "FetchError: no lunch PDF link found on tvakanten.se/menyer/",
+   "days": {
+    "tue": [
+     {
+      "text": "Helstekt pluma | broccoli | pepparsås | rotfruktsgratäng",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Fish & chips | sallad | dansk remouladsås | pommes frites",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "sallad"
+      ]
+     },
+     {
+      "text": "Svamprisotto | friterad grönkål",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "pasta"
+      ]
+     }
+    ],
+    "wed": [
+     {
+      "text": "Fläskfilé | persiljerot | rödvinssås | rostad potatis",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Fish & chips | sallad | dansk remouladsås | pommes frites",
+      "tag": "fisk",
+      "types": [
+       "fisk",
+       "sallad"
+      ]
+     },
+     {
+      "text": "Svamprisotto | friterad grönkål",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "pasta"
+      ]
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
@@ -1770,7 +1862,7 @@
       "text": "Grillad flankstek – Skysås, rostade rotfrukter och råstekt potatis"
      },
      {
-      "text": "Raggmunk med svamp och primörer – Svamp och primörer",
+      "text": "Raggmunk – Med svamp och primörer",
       "tag": "veg",
       "types": [
        "veg"
@@ -1786,13 +1878,13 @@
       ]
      },
      {
-      "text": "Stekt fläsk – Med raggmunk och rårörda lingon",
+      "text": "Äggpannkaka – Med stekt fläsk och rårörda lingon",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Raggmunk med svamp och primörer – Svamp och primörer",
+      "text": "Raggmunk – Med svamp och primörer",
       "tag": "veg",
       "types": [
        "veg"
@@ -1815,7 +1907,7 @@
       ]
      },
      {
-      "text": "Raggmunk med svamp och primörer – Svamp och primörer",
+      "text": "Raggmunk – Med svamp och primörer",
       "tag": "veg",
       "types": [
        "veg"
@@ -2411,7 +2503,7 @@
    "cuisine": "Modern svenskt",
    "static_menu": false,
    "days": {},
-   "error": "FetchError: HTTP 403 for https://www.kvartersmenyn.se/rest/16891",
+   "error": "ValidationError: parser returned no dishes for any weekday",
    "stale_week": null
   },
   {
@@ -3306,8 +3398,75 @@
    "lunch_hours": "11.00–13.30",
    "cuisine": "Husmanskost",
    "static_menu": false,
-   "days": {},
-   "error": "FetchError: HTTP 403 for https://gaffelkonst.kvartersmenyn.se/",
+   "days": {
+    "mon": [
+     {
+      "text": "Rågbrödsbakad fångst med potatispuré, rödbetor, kapris, syrad grädde, brynt smör och toppas med örter",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Friterad falafel med rostad potatis, syrlig yoghurtsås, svartvinbärs marinerad rödkål, rosésallad, smulad fetaost och persilja",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "sallad"
+      ]
+     },
+     {
+      "text": "Kryddstekt kyckling med krämig potatis, rostad kycklingsky, svartvinbärs marinerad rödkål, rosésallad och persilja",
+      "types": [
+       "kyckling",
+       "sallad"
+      ]
+     }
+    ],
+    "tue": [
+     {
+      "text": "Krämig gnocchi med ädelost, marinerad svartkål, hyvlat äpple och rostade valnötter",
+      "types": [
+       "pasta"
+      ]
+     },
+     {
+      "text": "Grillad lax med krossad potatis, senapskräm, marinerad svartkål, hyvlat äpple och rostade valnötter",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Kryddstekt pluma med colcannon potatis, tranbärssky och syrligt äppelmos smaksatt med pepparrot",
+      "types": [
+       "kott"
+      ]
+     },
+     {
+      "text": "Extra bjussig kakbuffé"
+     }
+    ],
+    "wed": [
+     {
+      "text": "Tack för i år, vi önskar en God jul & Gott slut på året."
+     },
+     {
+      "text": "Öppnar åter igen torsdag den 7 januari"
+     }
+    ],
+    "thu": [
+     {
+      "text": "Julafton"
+     }
+    ],
+    "fri": [
+     {
+      "text": "Juldagen"
+     }
+    ]
+   },
+   "error": null,
    "stale_week": null
   },
   {
@@ -3380,113 +3539,10 @@
    "days": {
     "mon": [
      {
-      "text": "Pannbiff med potatispuré, gräddsky och rårörda lingon",
-      "types": [
-       "kott"
-      ]
+      "text": "Ingen lunch vecka 52. Välkomna tillbaks 11/1"
      },
      {
-      "text": "Dillbakad kummel med smörad potatis, citronrostad morot och sandefjordsås",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Svamprisotto med kastanjecréme, fänkål- och äppelsallad samt rostade kastanjer",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta",
-       "sallad"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Fläskschnitzel med timjanpotatis, rödvinssky och ansjovissmör",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Pocherad spätta med örtstomp, syrad broccoli och vitvinssås",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Svamprisotto med kastanjecréme, fänkål- och äppelsallad samt rostade kastanjer",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta",
-       "sallad"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "Citronstekt kyckling med rostad potatis, tomatröra och parmesancréme",
-      "types": [
-       "kyckling"
-      ]
-     },
-     {
-      "text": "Laxfärsbiff med gräslökspotatis, sockerärtor och skaldjurssås",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "kott"
-      ]
-     },
-     {
-      "text": "Svamprisotto med kastanjecréme, fänkål- och äppelsallad samt rostade kastanjer",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta",
-       "sallad"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Jullunch – Endast förbokningar"
-     },
-     {
-      "text": "Svamprisotto med kastanjecréme, fänkål- och äppelsallad samt rostade kastanjer",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta",
-       "sallad"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "Långbakad karré med örtstekt potatis, grönpepparsås och picklad rödlök",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Panerad kummel med dillslungad potatis, ärtstomp och remoulade",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Svamprisotto med kastanjecréme, fänkål- och äppelsallad samt rostade kastanjer",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "pasta",
-       "sallad"
-      ]
+      "text": "God Jul & Gott Nytt År!"
      }
     ]
    },
