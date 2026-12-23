@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "week": 52,
- "generated_at": "2026-12-22T12:20:09+00:00",
+ "generated_at": "2026-12-23T11:57:08+00:00",
  "anchor": "Lennart Torstenssonsgatan, Göteborg",
  "restaurants": [
   {
@@ -1248,123 +1248,8 @@
    "lunch_hours": "11.00–15.00",
    "cuisine": "Indiskt",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "TIKKA MASALA – Grillad kycklingfilé med rostad paprika och tomater i en krämig sås.",
-      "types": [
-       "kyckling",
-       "gryta"
-      ]
-     },
-     {
-      "text": "BAINGAN GOSHT – Lammgryta tillagad med aubergin, lök, tomat och garam masala.",
-      "types": [
-       "kott",
-       "gryta"
-      ]
-     },
-     {
-      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "CHI VINDALOO – Kycklinggryta med ursprung från Goa. – Består av rödvin, vinäger, curryblad och kryddor.",
-      "types": [
-       "kyckling",
-       "gryta"
-      ]
-     },
-     {
-      "text": "GOAN FISH CURRY – Fiskfilégryta med tamarind, kokos, tomat och husets goda kryddor.",
-      "tag": "fisk",
-      "types": [
-       "fisk",
-       "gryta"
-      ]
-     },
-     {
-      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "wed": [
-     {
-      "text": "KADHAI CHI – Nordindisk kycklinggryta med paprika, salladslök, fänkål, svartpeppar och koriander.",
-      "types": [
-       "kyckling",
-       "gryta",
-       "sallad"
-      ]
-     },
-     {
-      "text": "SAAG GOSHT – Lammgryta tillagad med spenat, bockhornsklöver, vitlök och tomat.",
-      "types": [
-       "kott",
-       "gryta"
-      ]
-     },
-     {
-      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "CHI KALI MIRCH – Kycklingfilé tillagad med lök, tomat, svartpeppar och yoghurt.",
-      "types": [
-       "kyckling"
-      ]
-     },
-     {
-      "text": "KEEMA MATTER – Lammfärs gryta tillagad med ärtor, tomat och koriander.",
-      "types": [
-       "kott",
-       "gryta"
-      ]
-     },
-     {
-      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ],
-    "fri": [
-     {
-      "text": "SARSOAN KA TIKKA – Kycklingbröst marinerat med senap, vitlök, vitpeppar, ost och fänkål.",
-      "types": [
-       "kyckling"
-      ]
-     },
-     {
-      "text": "ACHARI GOSHT – Picklesmarinerat lamm med kokos och grön chili.",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "SABZI THAL (Kan fås vegansk) – Tre dagens vegetariska rätter och raita.",
-      "tag": "veg",
-      "types": [
-       "veg"
-      ]
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "FetchError: HTTP 403 for https://www.kvartersmenyn.se/rest/15808",
    "stale_week": null
   },
   {
@@ -1378,37 +1263,8 @@
    "lunch_hours": "Tis–fre 11.00–14.30 (stängt måndagar)",
    "cuisine": "Varierat",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "Stängt"
-     }
-    ],
-    "tue": [
-     {
-      "text": "Jul lunchbuffé"
-     }
-    ],
-    "wed": [
-     {
-      "text": "Vi serverar ingen lunch idag, men caféet håller öppet och erbjuder sallader, smörgåsar och fika. Vi stänger kl. 14.00.",
-      "types": [
-       "sallad"
-      ]
-     }
-    ],
-    "thu": [
-     {
-      "text": "Stängt"
-     }
-    ],
-    "fri": [
-     {
-      "text": "Stängt"
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "FetchError: HTTP 403 for https://www.kvartersmenyn.se/rest/17034",
    "stale_week": null
   },
   {
@@ -1486,23 +1342,21 @@
    "days": {
     "mon": [
      {
-      "text": "CHILI CON CARNE — Majskräm — Pico de gallo — Ångat ris"
-     },
-     {
-      "text": "Veckans: CHÈVRESALLAD — Betor — Valnötter — Svart ris — Salladsmix Öppettider kring jul & nyår Onsdag 23 dec: Endast kafé & cateringupphämtning (08.00–14.00) 24 dec–3 jan: Julstängt Från 4 jan: Öppet som vanligt igen!",
+      "text": "KRYDDSTEKT FLÄSKFILÉ — Brynt champinjon — Syrade pärllökar — Rödvinssky — Potatispuré — Rökt sidfläsk",
       "types": [
-       "sallad"
+       "kott"
       ]
      },
      {
-      "text": "Veckans vegetariska: Tillbaka igen — från vecka 1, 2027",
+      "text": "Veckans vegetariska: Vegetarisk moussakal — Tomatsky — Zucchini — Sojafärsragu",
       "tag": "veg",
       "types": [
-       "veg"
+       "veg",
+       "gryta"
       ]
      },
      {
-      "text": "Veckans sallad: CHÈVRESALLAD — Betor — Valnötter — Svart ris — Salladsmix",
+      "text": "Veckans sallad: Tillbaka igen — från vecka 2, 2027",
       "types": [
        "sallad"
       ]
@@ -1510,28 +1364,88 @@
     ],
     "tue": [
      {
-      "text": "VARMRÖKT LAX — Fransk potatissallad — Crudité — Örtsås eller",
+      "text": "BAKAD HAVSKATT — Jordnötssås — Ångat ris — Pak choi — Rostade nötter",
+      "tag": "fisk",
+      "types": [
+       "fisk"
+      ]
+     },
+     {
+      "text": "Veckans vegetariska: Vegetarisk moussakal — Tomatsky — Zucchini — Sojafärsragu",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Veckans sallad: Tillbaka igen — från vecka 2, 2027",
+      "types": [
+       "sallad"
+      ]
+     }
+    ],
+    "wed": [
+     {
+      "text": "STÄNGT"
+     },
+     {
+      "text": "Veckans vegetariska: Vegetarisk moussakal — Tomatsky — Zucchini — Sojafärsragu",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Veckans sallad: Tillbaka igen — från vecka 2, 2027",
+      "types": [
+       "sallad"
+      ]
+     }
+    ],
+    "thu": [
+     {
+      "text": "HAVETS WALLENBERGARE — Sojabönor — Vitvinssås — Rårörda lingon — Dillkokt potatis",
       "tag": "fisk",
       "types": [
        "fisk",
-       "sallad"
+       "kott"
       ]
      },
      {
-      "text": "Veckans: CHÈVRESALLAD — Betor — Valnötter — Svart ris — Salladsmix Öppettider kring jul & nyår Onsdag 23 dec: Endast kafé & cateringupphämtning (08.00–14.00) 24 dec–3 jan: Julstängt Från 4 jan: Öppet som vanligt igen!",
-      "types": [
-       "sallad"
-      ]
-     },
-     {
-      "text": "Veckans vegetariska: Tillbaka igen — från vecka 1, 2027",
+      "text": "Veckans vegetariska: Vegetarisk moussakal — Tomatsky — Zucchini — Sojafärsragu",
       "tag": "veg",
       "types": [
-       "veg"
+       "veg",
+       "gryta"
       ]
      },
      {
-      "text": "Veckans sallad: CHÈVRESALLAD — Betor — Valnötter — Svart ris — Salladsmix",
+      "text": "Veckans sallad: Tillbaka igen — från vecka 2, 2027",
+      "types": [
+       "sallad"
+      ]
+     }
+    ],
+    "fri": [
+     {
+      "text": "CONFITERAD ANKRAGU — Gnocchi — Gremolata — Parmesan",
+      "types": [
+       "gryta",
+       "pasta"
+      ]
+     },
+     {
+      "text": "Veckans vegetariska: Vegetarisk moussakal — Tomatsky — Zucchini — Sojafärsragu",
+      "tag": "veg",
+      "types": [
+       "veg",
+       "gryta"
+      ]
+     },
+     {
+      "text": "Veckans sallad: Tillbaka igen — från vecka 2, 2027",
       "types": [
        "sallad"
       ]
@@ -2503,7 +2417,7 @@
    "cuisine": "Modern svenskt",
    "static_menu": false,
    "days": {},
-   "error": "ValidationError: parser returned no dishes for any weekday",
+   "error": "FetchError: HTTP 403 for https://www.kvartersmenyn.se/rest/16891",
    "stale_week": null
   },
   {
@@ -3398,75 +3312,8 @@
    "lunch_hours": "11.00–13.30",
    "cuisine": "Husmanskost",
    "static_menu": false,
-   "days": {
-    "mon": [
-     {
-      "text": "Rågbrödsbakad fångst med potatispuré, rödbetor, kapris, syrad grädde, brynt smör och toppas med örter",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Friterad falafel med rostad potatis, syrlig yoghurtsås, svartvinbärs marinerad rödkål, rosésallad, smulad fetaost och persilja",
-      "tag": "veg",
-      "types": [
-       "veg",
-       "sallad"
-      ]
-     },
-     {
-      "text": "Kryddstekt kyckling med krämig potatis, rostad kycklingsky, svartvinbärs marinerad rödkål, rosésallad och persilja",
-      "types": [
-       "kyckling",
-       "sallad"
-      ]
-     }
-    ],
-    "tue": [
-     {
-      "text": "Krämig gnocchi med ädelost, marinerad svartkål, hyvlat äpple och rostade valnötter",
-      "types": [
-       "pasta"
-      ]
-     },
-     {
-      "text": "Grillad lax med krossad potatis, senapskräm, marinerad svartkål, hyvlat äpple och rostade valnötter",
-      "tag": "fisk",
-      "types": [
-       "fisk"
-      ]
-     },
-     {
-      "text": "Kryddstekt pluma med colcannon potatis, tranbärssky och syrligt äppelmos smaksatt med pepparrot",
-      "types": [
-       "kott"
-      ]
-     },
-     {
-      "text": "Extra bjussig kakbuffé"
-     }
-    ],
-    "wed": [
-     {
-      "text": "Tack för i år, vi önskar en God jul & Gott slut på året."
-     },
-     {
-      "text": "Öppnar åter igen torsdag den 7 januari"
-     }
-    ],
-    "thu": [
-     {
-      "text": "Julafton"
-     }
-    ],
-    "fri": [
-     {
-      "text": "Juldagen"
-     }
-    ]
-   },
-   "error": null,
+   "days": {},
+   "error": "FetchError: HTTP 403 for https://gaffelkonst.kvartersmenyn.se/",
    "stale_week": null
   },
   {
@@ -3561,7 +3408,7 @@
    "cuisine": "Husmanskost",
    "static_menu": false,
    "days": {},
-   "error": "ValidationError: parser returned no dishes for any weekday",
+   "error": "FetchError: failed to fetch https://matsmak.se/dagens-lunch/ after 3 attempts: HTTPSConnectionPool(host='matsmak.se', port=443): Max retries exceeded with url: /dagens-lunch/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='matsmak.se', port=443) at 0x7ff52c7cbb60>, 'Connection to matsmak.se timed out. (connect timeout=20)'))",
    "stale_week": null
   },
   {
