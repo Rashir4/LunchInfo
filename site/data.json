@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "week": 52,
- "generated_at": "2026-12-23T11:57:08+00:00",
+ "generated_at": "2026-12-24T12:02:26+00:00",
  "anchor": "Lennart Torstenssonsgatan, Göteborg",
  "restaurants": [
   {
@@ -240,20 +240,20 @@
    "days": {
     "mon": [
      {
-      "text": "Fläskschnitzel med rödvinssås, Café de Paris-smör, kapris & anjoviskrossad potatis, ärtor, citron & persilja",
+      "text": "Fläskschnitzel med rödvinssås, Café de Paris-smör, kapris- & ansjoviskrossad potatis, ärtor, citron och persilja",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Panerad rödspätta med rökig lök- och äppleremouladsås, syrad rödlök, krossad potatis och citron",
+      "text": "Panerad torsk med rökig lök- och äppleremouladsås, syrad rödlök, krossad potatis med örter och citron",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
+      "text": "Bakad blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ],
     "tue": [
@@ -264,14 +264,14 @@
       ]
      },
      {
-      "text": "Panerad rödspätta med rökig lök och äpple remouladsås, syrad rödlök, krossade potatis med örter och citron",
+      "text": "Panerad torsk med rökig lök- och äppleremouladsås, syrad rödlök, krossad potatis med örter och citron",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
+      "text": "Bakad blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ],
     "wed": [
@@ -282,14 +282,14 @@
       ]
      },
      {
-      "text": "Panerad rödspätta med rökig lök och äpple remouladsås, syrad rödlök, krossade potatis med örter och citron",
+      "text": "Panerad torsk med rökig lök- och äppleremouladsås, syrad rödlök, krossad potatis med örter och citron",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
+      "text": "Bakad blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ],
     "thu": [
@@ -300,32 +300,32 @@
       ]
      },
      {
-      "text": "Panerad rödspätta med rökig lök och äpple remouladsås, syrad rödlök, krossade potatis med örter och citron",
+      "text": "Panerad torsk med rökig lök- och äppleremouladsås, syrad rödlök, krossad potatis med örter och citron",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
+      "text": "Bakad blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ],
     "fri": [
      {
-      "text": "Kalvhögrev med rostad potatis, dragonkål, persilja och skysås",
+      "text": "Kalvhögrev med rostad potatis, krämig dragonkål, persilja och skysås",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Panerad rödspätta med rökig lök och äpple remouladsås, syrad rödlök, krossade potatis med örter och citron",
+      "text": "Panerad torsk med rökig lök- och äppleremouladsås, syrad rödlök, krossad potatis med örter och citron",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Bakat blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
+      "text": "Bakad blomkål med yuzu-bryntsmör, tärnad rödbeta, blomkålpuré med miso, krossade Marcona mandlar och persilja"
      }
     ]
    },
@@ -2665,23 +2665,24 @@
    "days": {
     "mon": [
      {
-      "text": "Köttbullar med gräddsås, potatismos, pressgurka och lingonsylt",
+      "text": "Pannbiff med potatismos, brunsås, lingon och pressgurka",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Sprödbakad koljafilé med rom & dillsås, potatis och citron",
+      "text": "Sprödbakad dagens fångst med Dansk remouladsås, potatis och citron",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Vegetarisk chili sin carne serveras med ris",
+      "text": "Vegetarisk kokos och ingefäragryta serveras med ris",
       "tag": "veg",
       "types": [
-       "veg"
+       "veg",
+       "gryta"
       ]
      },
      {
@@ -2699,7 +2700,7 @@
       ]
      },
      {
-      "text": "Pocherad kolja i persiljesås serveras med duchesse potatis",
+      "text": "Pocherad dagens fångst i räksås serveras med duchesse potatis",
       "tag": "fisk",
       "types": [
        "fisk"
@@ -2733,20 +2734,20 @@
     ],
     "wed": [
      {
-      "text": "Pannbiff med löksås serveras med potatismos, lingonsylt",
+      "text": "Schnitzel serveras med pommes frites, bearnaise och ärtor",
       "types": [
        "kott"
       ]
      },
      {
-      "text": "Stekt Dagens fångst med skagencremé, potatis, och citron",
+      "text": "Ugnstekt laxfilé med skagencréme, potatis och citron",
       "tag": "fisk",
       "types": [
        "fisk"
       ]
      },
      {
-      "text": "Vegetarisk, tryffelpasta med vin, svamp toppas med pinjenötter",
+      "text": "Vegetarisk kantarllepasta me sparris toppas med grana padano",
       "tag": "veg",
       "types": [
        "veg",
@@ -2760,7 +2761,7 @@
       ]
      },
      {
-      "text": "idag bjuder vi på dessert"
+      "text": "Idag bjuder vi på dessert"
      }
     ],
     "thu": [
@@ -2768,7 +2769,7 @@
       "text": "Stängt"
      },
      {
-      "text": "God Jul Önskar vi på Bror & Bord"
+      "text": "Gott Nytt År önskar vi på Bror & Bord"
      }
     ],
     "fri": [
@@ -2776,12 +2777,12 @@
       "text": "Stängt"
      },
      {
-      "text": "Vi öppnar igen måndagen 28 december"
+      "text": "Vi öppnar igen måndagen 4 januari"
      }
     ]
    },
    "error": null,
-   "stale_week": null
+   "stale_week": 53
   },
   {
    "id": "gowri",
@@ -3408,7 +3409,7 @@
    "cuisine": "Husmanskost",
    "static_menu": false,
    "days": {},
-   "error": "FetchError: failed to fetch https://matsmak.se/dagens-lunch/ after 3 attempts: HTTPSConnectionPool(host='matsmak.se', port=443): Max retries exceeded with url: /dagens-lunch/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='matsmak.se', port=443) at 0x7ff52c7cbb60>, 'Connection to matsmak.se timed out. (connect timeout=20)'))",
+   "error": "FetchError: failed to fetch https://matsmak.se/dagens-lunch/ after 3 attempts: HTTPSConnectionPool(host='matsmak.se', port=443): Max retries exceeded with url: /dagens-lunch/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='matsmak.se', port=443) at 0x7f5c9c6b3a70>, 'Connection to matsmak.se timed out. (connect timeout=20)'))",
    "stale_week": null
   },
   {
